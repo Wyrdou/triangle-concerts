@@ -1,19 +1,19 @@
 {
- "dernier_scan": "2026-11-28T16:54:20Z",
+ "dernier_scan": "2026-11-28T19:15:37Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 550,
-  "dans_la_zone": 484,
+  "recus": 544,
+  "dans_la_zone": 478,
   "retenus": 120,
   "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   162
+   159
   ],
   [
    "Chanson Francaise",
@@ -21,7 +21,7 @@
   ],
   [
    "Rock",
-   131
+   128
   ],
   [
    "Hip-Hop/Rap",
@@ -45,11 +45,11 @@
   ],
   [
    "World",
-   14
+   13
   ],
   [
    "Alternative Rock",
-   12
+   11
   ],
   [
    "French Pop",
@@ -152,10 +152,6 @@
    2
   ],
   [
-   "Folk",
-   2
-  ],
-  [
    "Indie Rock",
    2
   ],
@@ -169,6 +165,10 @@
   ],
   [
    "Electronica Mainstream",
+   2
+  ],
+  [
+   "Bach",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "89 concert(s) avec la lecture transverse",
+   "message": "87 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 79,
-     "concerts": 73
+     "concerts": 71
     },
     {
      "terme": "récital",
