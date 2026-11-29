@@ -1,13 +1,13 @@
 {
- "dernier_scan": "2026-11-28T19:15:37Z",
+ "dernier_scan": "2026-11-29T01:18:31Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 544,
-  "dans_la_zone": 478,
-  "retenus": 120,
+  "recus": 607,
+  "dans_la_zone": 526,
+  "retenus": 121,
   "sans_style": 50
  },
  "styles_vus": [
@@ -22,6 +22,14 @@
   [
    "Rock",
    128
+  ],
+  [
+   "Arts et culture",
+   48
+  ],
+  [
+   "Concert",
+   48
   ],
   [
    "Hip-Hop/Rap",
@@ -162,14 +170,6 @@
   [
    "Country Blues",
    2
-  ],
-  [
-   "Electronica Mainstream",
-   2
-  ],
-  [
-   "Bach",
-   2
   ]
  ],
  "pages": [
@@ -182,8 +182,8 @@
   {
    "nom": "Le Fil",
    "url": "https://www.le-fil.com/",
-   "ok": true,
-   "message": "0 artiste(s) repéré(s)"
+   "ok": false,
+   "message": "HTTPError"
   },
   {
    "nom": "Le Transbordeur",
@@ -220,7 +220,7 @@
    "recherches": [
     {
      "terme": "concert",
-     "lus": 79,
+     "lus": 77,
      "concerts": 71
     },
     {
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 147,
+     "lus": 144,
      "concerts": 8
     },
     {
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": false,
-   "message": "L'agenda de Clermont-Ferrand a répondu 429."
+   "ok": true,
+   "message": "63 concert(s) sur 472 événement(s)"
   }
  ]
 }
