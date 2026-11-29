@@ -1,5 +1,5 @@
 {
- "dernier_scan": "2026-11-29T01:18:31Z",
+ "dernier_scan": "2026-11-29T07:15:36Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
@@ -182,8 +182,8 @@
   {
    "nom": "Le Fil",
    "url": "https://www.le-fil.com/",
-   "ok": false,
-   "message": "HTTPError"
+   "ok": true,
+   "message": "0 artiste(s) repéré(s)"
   },
   {
    "nom": "Le Transbordeur",
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "63 concert(s) sur 472 événement(s)"
+   "message": "63 concert(s) sur 458 événement(s)"
   }
  ]
 }
