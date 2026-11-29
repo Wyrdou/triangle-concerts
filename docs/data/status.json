@@ -1,12 +1,12 @@
 {
- "dernier_scan": "2026-11-29T16:57:13Z",
+ "dernier_scan": "2026-11-29T19:15:36Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 542,
-  "dans_la_zone": 477,
+  "recus": 540,
+  "dans_la_zone": 475,
   "retenus": 119,
   "sans_style": 49
  },
@@ -21,7 +21,7 @@
   ],
   [
    "Rock",
-   128
+   127
   ],
   [
    "Hip-Hop/Rap",
@@ -37,7 +37,7 @@
   ],
   [
    "Metal",
-   17
+   16
   ],
   [
    "French Rap",
@@ -45,7 +45,7 @@
   ],
   [
    "World",
-   13
+   12
   ],
   [
    "Alternative Rock",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 144,
+     "lus": 142,
      "concerts": 8
     },
     {
