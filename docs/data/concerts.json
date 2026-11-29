@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-929263",
-   "ids": [
-    "oa-929263"
-   ],
-   "titre": "Concert de Ste Cécile \"Ballades dans Paris\"",
-   "artistes": [],
-   "date": "2026-11-29",
-   "heure": "15:30",
-   "salle": "Espace Mosaïque",
-   "salle_id": "oa-90656702",
-   "ville": "Saint-Priest",
-   "lat": 45.693889,
-   "lon": 4.930338,
-   "url": "https://openagenda.com/cmf/events/929263_concert-de-ste-cecile-ballades-dans-paris",
-   "styles": [],
-   "statut": "rescheduled",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Confédération Musicale de France",
-    "url": "https://www.cmf-musique.org",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-03"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "signale": false
-  },
-  {
    "id": "oa-82460593",
    "ids": [
     "oa-82460593"
@@ -318,8 +286,7 @@
   {
    "id": "ZkyMmBwZ1A7G0G-",
    "ids": [
-    "ZkyMmBwZ1A7G0G-",
-    "cf-8054413"
+    "ZkyMmBwZ1A7G0G-"
    ],
    "titre": "YANNS",
    "artistes": [
@@ -463,8 +430,7 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
-    "cf-8054438"
+    "ZkyMmBwZ1A7G3bI"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -542,8 +508,7 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
+    "ZkyMmBwZ1A71Fx8"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -2475,8 +2440,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
