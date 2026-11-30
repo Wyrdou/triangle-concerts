@@ -286,8 +286,7 @@
   {
    "id": "ZkyMmBwZ1A7G0G-",
    "ids": [
-    "ZkyMmBwZ1A7G0G-",
-    "cf-8054413"
+    "ZkyMmBwZ1A7G0G-"
    ],
    "titre": "YANNS",
    "artistes": [
@@ -431,8 +430,7 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
-    "cf-8054438"
+    "ZkyMmBwZ1A7G3bI"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -510,8 +508,7 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
+    "ZkyMmBwZ1A71Fx8"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -680,6 +677,38 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-11-18T07:15:37Z",
+   "signale": true
+  },
+  {
+   "id": "oa-51041449",
+   "ids": [
+    "oa-51041449"
+   ],
+   "titre": "Concert de Noël des Chœurs de Saint-Priest en Jarez",
+   "artistes": [],
+   "date": "2026-12-13",
+   "heure": "15:00",
+   "salle": "Eglise de Saint-Priest-en-Jarez, Place Jean Baptiste Per, Saint-Priest-en-Jarez, France",
+   "salle_id": "oa-23860883",
+   "ville": "Saint-Priest-en-Jarez",
+   "lat": 45.473795,
+   "lon": 4.378638,
+   "url": "https://bamboche.io/events/6b0d4ab1aded40e5a5543e38",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Bamboche",
+    "url": "https://bamboche.io",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-30"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-11-30T19:15:38Z",
    "signale": true
   },
   {
@@ -1094,44 +1123,6 @@
    "signale": false
   },
   {
-   "id": "ZkyMmBwZ1A7C3bb",
-   "ids": [
-    "ZkyMmBwZ1A7C3bb"
-   ],
-   "titre": "BIGFLO & OLI",
-   "artistes": [
-    "Bigflo et Oli"
-   ],
-   "date": "2027-01-28",
-   "heure": "20:30",
-   "salle": "ZENITH - SAINT ETIENNE",
-   "salle_id": "rZ7SnyZaei6",
-   "ville": "St Etienne",
-   "lat": 45.454126,
-   "lon": 4.395109,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/bigflo-oli-billet/idmanif/669683/idseance/4392618",
-   "styles": [
-    "Hip-Hop/Rap"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-08-06T08:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
    "id": "ZkyMmBwZ1A78Iux",
    "ids": [
     "ZkyMmBwZ1A78Iux"
@@ -1158,44 +1149,6 @@
      "type": "publique",
      "nom": "Vente générale",
      "debut": "2026-09-24T12:58:54Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
-   "id": "ZkyMmBwZ1A7CZbd",
-   "ids": [
-    "ZkyMmBwZ1A7CZbd"
-   ],
-   "titre": "BIGFLO & OLI",
-   "artistes": [
-    "Bigflo et Oli"
-   ],
-   "date": "2027-01-29",
-   "heure": "20:00",
-   "salle": "ZENITH D'AUVERGNE",
-   "salle_id": "rZFSnyZAa1a",
-   "ville": "Cournon D Auvergne",
-   "lat": 45.742359,
-   "lon": 3.196579,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/bigflo-oli-billet/idmanif/667104/idseance/4380603",
-   "styles": [
-    "Hip-Hop/Rap"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-07-13T08:00:00Z"
     }
    ],
    "source": {
@@ -1910,7 +1863,7 @@
     {
      "type": "publique",
      "nom": "Vente générale",
-     "debut": "2026-11-27T18:39:42Z"
+     "debut": "2026-11-30T11:14:05Z"
     }
    ],
    "source": {
@@ -2443,8 +2396,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -4036,6 +3988,82 @@
      "type": "publique",
      "nom": "Vente générale",
      "debut": "2026-11-03T11:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-11-02T15:28:18Z",
+   "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A7C3bb",
+   "ids": [
+    "ZkyMmBwZ1A7C3bb"
+   ],
+   "titre": "BIGFLO & OLI",
+   "artistes": [
+    "Bigflo et Oli"
+   ],
+   "date": "2027-10-29",
+   "heure": "20:00",
+   "salle": "ZENITH - SAINT ETIENNE",
+   "salle_id": "rZ7SnyZaei6",
+   "ville": "St Etienne",
+   "lat": 45.454126,
+   "lon": 4.395109,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/bigflo-oli-billet/idmanif/669683/idseance/4392618",
+   "styles": [
+    "Hip-Hop/Rap"
+   ],
+   "statut": "rescheduled",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-11-30T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-11-02T15:28:18Z",
+   "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A7CZbd",
+   "ids": [
+    "ZkyMmBwZ1A7CZbd"
+   ],
+   "titre": "BIGFLO & OLI",
+   "artistes": [
+    "Bigflo et Oli"
+   ],
+   "date": "2027-10-30",
+   "heure": "20:00",
+   "salle": "ZENITH D'AUVERGNE",
+   "salle_id": "rZFSnyZAa1a",
+   "ville": "Cournon D Auvergne",
+   "lat": 45.742359,
+   "lon": 3.196579,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/bigflo-oli-billet/idmanif/667104/idseance/4380603",
+   "styles": [
+    "Hip-Hop/Rap"
+   ],
+   "statut": "rescheduled",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-03T09:00:00Z"
     }
    ],
    "source": {

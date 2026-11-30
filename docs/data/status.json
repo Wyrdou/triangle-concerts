@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-11-30T07:15:37Z",
+ "dernier_scan": "2026-11-30T19:15:38Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 601,
-  "dans_la_zone": 521,
+  "recus": 544,
+  "dans_la_zone": 479,
   "retenus": 120,
-  "sans_style": 49
+  "sans_style": 50
  },
  "styles_vus": [
   [
@@ -17,7 +17,7 @@
   ],
   [
    "Chanson Francaise",
-   153
+   154
   ],
   [
    "Rock",
@@ -25,14 +25,6 @@
   ],
   [
    "Hip-Hop/Rap",
-   46
-  ],
-  [
-   "Arts et culture",
-   46
-  ],
-  [
-   "Concert",
    46
   ],
   [
@@ -45,7 +37,7 @@
   ],
   [
    "Metal",
-   16
+   18
   ],
   [
    "French Rap",
@@ -170,6 +162,14 @@
   [
    "Country Blues",
    2
+  ],
+  [
+   "Electronica Mainstream",
+   2
+  ],
+  [
+   "Bach",
+   2
   ]
  ],
  "pages": [
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "86 concert(s) avec la lecture transverse",
+   "message": "87 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 76,
-     "concerts": 70
+     "lus": 77,
+     "concerts": 71
     },
     {
      "terme": "récital",
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": true,
-   "message": "61 concert(s) sur 437 événement(s)"
+   "ok": false,
+   "message": "L'agenda de Clermont-Ferrand a répondu 429."
   }
  ]
 }
