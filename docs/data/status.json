@@ -1,13 +1,13 @@
 {
- "dernier_scan": "2026-11-29T19:15:36Z",
+ "dernier_scan": "2026-11-30T01:55:51Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 540,
-  "dans_la_zone": 475,
-  "retenus": 119,
+  "recus": 601,
+  "dans_la_zone": 521,
+  "retenus": 120,
   "sans_style": 49
  },
  "styles_vus": [
@@ -25,6 +25,14 @@
   ],
   [
    "Hip-Hop/Rap",
+   46
+  ],
+  [
+   "Arts et culture",
+   46
+  ],
+  [
+   "Concert",
    46
   ],
   [
@@ -162,14 +170,6 @@
   [
    "Country Blues",
    2
-  ],
-  [
-   "Electronica Mainstream",
-   2
-  ],
-  [
-   "Bach",
-   2
   ]
  ],
  "pages": [
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 142,
+     "lus": 141,
      "concerts": 8
     },
     {
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": false,
-   "message": "L'agenda de Clermont-Ferrand a répondu 429."
+   "ok": true,
+   "message": "61 concert(s) sur 458 événement(s)"
   }
  ]
 }

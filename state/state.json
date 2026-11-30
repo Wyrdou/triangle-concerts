@@ -714,16 +714,6 @@
    "ventes": {},
    "rappels": []
   },
-  "oa-92690185": {
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "ids": [
-    "oa-92690185"
-   ],
-   "date": "2026-11-27",
-   "statut": "",
-   "ventes": {},
-   "rappels": []
-  },
   "oa-929263": {
    "premier_scan": "2026-11-03T15:04:08Z",
    "ids": [
@@ -1447,5 +1437,5 @@
   ]
  },
  "oa_transverse": true,
- "resume_semaine": "2026-S48"
+ "resume_semaine": "2026-S49"
 }
