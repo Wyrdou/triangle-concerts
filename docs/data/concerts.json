@@ -286,8 +286,7 @@
   {
    "id": "ZkyMmBwZ1A7G0G-",
    "ids": [
-    "ZkyMmBwZ1A7G0G-",
-    "cf-8054413"
+    "ZkyMmBwZ1A7G0G-"
    ],
    "titre": "YANNS",
    "artistes": [
@@ -431,8 +430,7 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
-    "cf-8054438"
+    "ZkyMmBwZ1A7G3bI"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -510,8 +508,7 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
+    "ZkyMmBwZ1A71Fx8"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -2399,8 +2396,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -4342,6 +4338,47 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-11-18T17:16:19Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A7oJuE",
+   "ids": [
+    "ZkyMmBwZ1A7oJuE"
+   ],
+   "titre": "YANNS",
+   "artistes": [
+    "Yanns"
+   ],
+   "date": "2027-11-28",
+   "heure": "17:00",
+   "salle": "ZENITH - SAINT ETIENNE",
+   "salle_id": "rZ7SnyZaei6",
+   "ville": "St Etienne",
+   "lat": 45.454126,
+   "lon": 4.395109,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/yanns-billet/idmanif/680255/idseance/4466367",
+   "styles": [
+    "Rock",
+    "Pop",
+    "Hip-Hop/Rap",
+    "French Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-01T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-01T19:15:37Z",
    "signale": true
   },
   {

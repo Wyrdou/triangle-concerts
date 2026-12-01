@@ -1,39 +1,31 @@
 {
- "dernier_scan": "2026-12-01T07:15:42Z",
+ "dernier_scan": "2026-12-01T19:15:37Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 604,
-  "dans_la_zone": 524,
+  "recus": 549,
+  "dans_la_zone": 484,
   "retenus": 121,
   "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   159
+   162
   ],
   [
    "Chanson Francaise",
-   154
+   157
   ],
   [
    "Rock",
-   127
+   129
   ],
   [
    "Hip-Hop/Rap",
-   46
-  ],
-  [
-   "Arts et culture",
-   45
-  ],
-  [
-   "Concert",
-   45
+   47
   ],
   [
    "Dance/Electronic",
@@ -49,7 +41,7 @@
   ],
   [
    "French Rap",
-   14
+   15
   ],
   [
    "World",
@@ -84,15 +76,19 @@
    7
   ],
   [
+   "Heavy Metal",
+   7
+  ],
+  [
    "Adult Contemporary",
    7
   ],
   [
-   "Heavy Metal",
-   6
+   "R&B",
+   5
   ],
   [
-   "R&B",
+   "Alternative",
    5
   ],
   [
@@ -101,10 +97,6 @@
   ],
   [
    "Gospel",
-   4
-  ],
-  [
-   "Alternative",
    4
   ],
   [
@@ -129,6 +121,10 @@
   ],
   [
    "baroque",
+   3
+  ],
+  [
+   "Loire",
    3
   ],
   [
@@ -169,6 +165,10 @@
   ],
   [
    "Country Blues",
+   2
+  ],
+  [
+   "Electronica Mainstream",
    2
   ]
  ],
@@ -220,7 +220,7 @@
    "recherches": [
     {
      "terme": "concert",
-     "lus": 77,
+     "lus": 78,
      "concerts": 71
     },
     {
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 139,
+     "lus": 138,
      "concerts": 8
     },
     {
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": true,
-   "message": "60 concert(s) sur 436 événement(s)"
+   "ok": false,
+   "message": "L'agenda de Clermont-Ferrand a répondu 429."
   }
  ]
 }
