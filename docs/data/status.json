@@ -1,39 +1,31 @@
 {
- "dernier_scan": "2026-12-02T07:15:36Z",
+ "dernier_scan": "2026-12-02T19:15:38Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 608,
-  "dans_la_zone": 528,
-  "retenus": 122,
-  "sans_style": 50
+  "recus": 550,
+  "dans_la_zone": 484,
+  "retenus": 120,
+  "sans_style": 49
  },
  "styles_vus": [
   [
    "Pop",
-   162
+   163
   ],
   [
    "Chanson Francaise",
-   157
+   158
   ],
   [
    "Rock",
-   129
+   130
   ],
   [
    "Hip-Hop/Rap",
    47
-  ],
-  [
-   "Arts et culture",
-   44
-  ],
-  [
-   "Concert",
-   44
   ],
   [
    "Dance/Electronic",
@@ -45,7 +37,7 @@
   ],
   [
    "Metal",
-   18
+   17
   ],
   [
    "French Rap",
@@ -64,16 +56,16 @@
    10
   ],
   [
+   "Reggae",
+   9
+  ],
+  [
    "Jazz",
    9
   ],
   [
    "Club Dance",
    9
-  ],
-  [
-   "Reggae",
-   8
   ],
   [
    "Children's Music",
@@ -96,15 +88,15 @@
    5
   ],
   [
-   "Alternative",
-   5
-  ],
-  [
    "Religious",
    4
   ],
   [
    "Gospel",
+   4
+  ],
+  [
+   "Alternative",
    4
   ],
   [
@@ -118,6 +110,10 @@
   [
    "chanson",
    4
+  ],
+  [
+   "Singer-Songwriter",
+   3
   ],
   [
    "Classical",
@@ -160,15 +156,19 @@
    2
   ],
   [
-   "Singer-Songwriter",
-   2
-  ],
-  [
-   "Indie Rock",
+   "Latin",
    2
   ],
   [
    "Blues",
+   2
+  ],
+  [
+   "Country Blues",
+   2
+  ],
+  [
+   "Electronica Mainstream",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "87 concert(s) avec la lecture transverse",
+   "message": "86 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 76,
-     "concerts": 71
+     "lus": 75,
+     "concerts": 70
     },
     {
      "terme": "récital",
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": true,
-   "message": "59 concert(s) sur 441 événement(s)"
+   "ok": false,
+   "message": "L'agenda de Clermont-Ferrand a répondu 429."
   }
  ]
 }

@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-82460593",
-   "ids": [
-    "oa-82460593"
-   ],
-   "titre": "Concert acoustique - AMI",
-   "artistes": [],
-   "date": "2026-12-02",
-   "heure": "12:45",
-   "salle": "Salle René Char (bâtiment La Rotonde, INSA Lyon, campus La Doua)",
-   "salle_id": "oa-98516635",
-   "ville": "Villeurbanne",
-   "lat": 45.782382,
-   "lon": 4.874914,
-   "url": "https://openagenda.com/villeurbanne2022/events/82460593_concert-acoustique-ami-9415094",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Villeurbanne - Agenda culturel",
-    "url": "https://viva.villeurbanne.fr/Agenda/list",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-27"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "signale": false
-  },
-  {
    "id": "ZkyMmBwZ1A7ueOE",
    "ids": [
     "ZkyMmBwZ1A7ueOE"
@@ -286,8 +254,7 @@
   {
    "id": "ZkyMmBwZ1A7G0G-",
    "ids": [
-    "ZkyMmBwZ1A7G0G-",
-    "cf-8054413"
+    "ZkyMmBwZ1A7G0G-"
    ],
    "titre": "YANNS",
    "artistes": [
@@ -431,8 +398,7 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
-    "cf-8054438"
+    "ZkyMmBwZ1A7G3bI"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -510,8 +476,7 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
+    "ZkyMmBwZ1A71Fx8"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -1848,7 +1813,7 @@
    "ids": [
     "ZkyMmBwZ1A7oI7k"
    ],
-   "titre": "PLANÈTE BOUM BOUM   EESAH YASUKE",
+   "titre": "EESAH YASUKE  PLANÈTE BOUM BOUM",
    "artistes": [],
    "date": "2027-03-12",
    "heure": "19:45",
@@ -1857,7 +1822,7 @@
    "ville": "Lyon",
    "lat": 45.735987,
    "lon": 4.815583,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/planete-boum-boum-eesah-yasuke-billet/idmanif/680459/idseance/4468106",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/eesah-yasuke-planete-boum-boum-billet/idmanif/680459/idseance/4468106",
    "styles": [
     "Hip-Hop/Rap"
    ],
@@ -2399,8 +2364,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -2989,8 +2953,7 @@
   {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
-    "ZkyMmBwZ1A7awfU",
-    "cf-7673046"
+    "ZkyMmBwZ1A7awfU"
    ],
    "titre": "HIBA TAWAJI INVITE IBRAHIM MAALOUF",
    "artistes": [],
