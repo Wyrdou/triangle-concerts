@@ -919,6 +919,38 @@
    "signale": false
   },
   {
+   "id": "oa-60036825",
+   "ids": [
+    "oa-60036825"
+   ],
+   "titre": "Concert de Noël du Chœur des Bateliers",
+   "artistes": [],
+   "date": "2026-12-20",
+   "heure": "17:00",
+   "salle": "Église Sainte-Martine, Pont-du-Château, France",
+   "salle_id": "oa-94775979",
+   "ville": "Pont-du-Château",
+   "lat": 45.798293,
+   "lon": 3.255782,
+   "url": "https://bamboche.io/events/6b10785eaded40e5a55cfc67",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Bamboche",
+    "url": "https://bamboche.io",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-03"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-03T10:16:41Z",
+   "signale": true
+  },
+  {
    "id": "oa-62828454",
    "ids": [
     "oa-62828454"
@@ -3786,6 +3818,44 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A7oEG8",
+   "ids": [
+    "ZkyMmBwZ1A7oEG8"
+   ],
+   "titre": "SCH",
+   "artistes": [
+    "SCH"
+   ],
+   "date": "2027-07-23",
+   "heure": "20:30",
+   "salle": "THEATRE ANTIQUE",
+   "salle_id": "rZ6SnyZ61e",
+   "ville": "Vienne",
+   "lat": 45.524705,
+   "lon": 4.878229,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/sch-billet/idmanif/680341/idseance/4467310",
+   "styles": [
+    "Hip-Hop/Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-03T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-03T10:16:41Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7o4Pw",

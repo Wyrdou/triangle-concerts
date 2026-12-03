@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-03T07:15:35Z",
+ "dernier_scan": "2026-12-03T10:16:41Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 606,
-  "dans_la_zone": 526,
-  "retenus": 121,
-  "sans_style": 49
+  "recus": 608,
+  "dans_la_zone": 528,
+  "retenus": 123,
+  "sans_style": 50
  },
  "styles_vus": [
   [
@@ -25,7 +25,7 @@
   ],
   [
    "Hip-Hop/Rap",
-   47
+   48
   ],
   [
    "Arts et culture",
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "86 concert(s) avec la lecture transverse",
+   "message": "87 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 76,
-     "concerts": 70
+     "lus": 77,
+     "concerts": 71
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 138,
+     "lus": 139,
      "concerts": 8
     },
     {
