@@ -1,47 +1,6 @@
 {
  "concerts": [
   {
-   "id": "ZkyMmBwZ1A7ueOE",
-   "ids": [
-    "ZkyMmBwZ1A7ueOE"
-   ],
-   "titre": "IMANY",
-   "artistes": [
-    "Imany"
-   ],
-   "date": "2026-12-03",
-   "heure": "20:00",
-   "salle": "RADIANT - BELLEVUE",
-   "salle_id": "rZ6SnyZ6dv",
-   "ville": "Caluire Et Cuire",
-   "lat": 45.797363,
-   "lon": 4.842895,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/imany-billet/idmanif/660315/idtier/18864121",
-   "styles": [
-    "Rock",
-    "Pop",
-    "R&B",
-    "Pop-Soul"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-06-15T08:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "R&B, soul et funk"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
    "id": "ZkyMmBwZ1A7F-Pd",
    "ids": [
     "ZkyMmBwZ1A7F-Pd"
@@ -254,8 +213,7 @@
   {
    "id": "ZkyMmBwZ1A7G0G-",
    "ids": [
-    "ZkyMmBwZ1A7G0G-",
-    "cf-8054413"
+    "ZkyMmBwZ1A7G0G-"
    ],
    "titre": "YANNS",
    "artistes": [
@@ -399,8 +357,7 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
-    "cf-8054438"
+    "ZkyMmBwZ1A7G3bI"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -478,8 +435,7 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
+    "ZkyMmBwZ1A71Fx8"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -2399,8 +2355,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -2989,8 +2944,7 @@
   {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
-    "ZkyMmBwZ1A7awfU",
-    "cf-7673046"
+    "ZkyMmBwZ1A7awfU"
    ],
    "titre": "HIBA TAWAJI INVITE IBRAHIM MAALOUF",
    "artistes": [],
@@ -4459,18 +4413,6 @@
   }
  ],
  "reperes": [
-  {
-   "artiste": "Orelsan",
-   "salle": "Bercy",
-   "url": "https://www.accorarena.com/fr/",
-   "nouveau": false
-  },
-  {
-   "artiste": "Orelsan",
-   "salle": "LDLC Arena",
-   "url": "https://www.ldlcarena.com/",
-   "nouveau": false
-  },
   {
    "artiste": "PLK",
    "salle": "LDLC Arena",

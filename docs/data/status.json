@@ -1,19 +1,19 @@
 {
- "dernier_scan": "2026-12-03T10:16:41Z",
+ "dernier_scan": "2026-12-03T19:15:39Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 608,
-  "dans_la_zone": 528,
-  "retenus": 123,
+  "recus": 548,
+  "dans_la_zone": 483,
+  "retenus": 121,
   "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   162
+   161
   ],
   [
    "Chanson Francaise",
@@ -21,19 +21,11 @@
   ],
   [
    "Rock",
-   129
+   128
   ],
   [
    "Hip-Hop/Rap",
    48
-  ],
-  [
-   "Arts et culture",
-   43
-  ],
-  [
-   "Concert",
-   43
   ],
   [
    "Dance/Electronic",
@@ -45,7 +37,7 @@
   ],
   [
    "Metal",
-   17
+   16
   ],
   [
    "French Rap",
@@ -84,16 +76,12 @@
    7
   ],
   [
-   "Heavy Metal",
-   7
-  ],
-  [
    "Adult Contemporary",
    7
   ],
   [
-   "R&B",
-   5
+   "Heavy Metal",
+   6
   ],
   [
    "Religious",
@@ -101,6 +89,10 @@
   ],
   [
    "Gospel",
+   4
+  ],
+  [
+   "R&B",
    4
   ],
   [
@@ -170,6 +162,14 @@
   [
    "Blues",
    2
+  ],
+  [
+   "Country Blues",
+   2
+  ],
+  [
+   "Electronica Mainstream",
+   2
   ]
  ],
  "pages": [
@@ -200,14 +200,14 @@
   {
    "nom": "Bercy",
    "url": "https://www.accorarena.com/fr/",
-   "ok": true,
-   "message": "1 artiste(s) repéré(s)"
+   "ok": false,
+   "message": "HTTPError"
   },
   {
    "nom": "LDLC Arena",
    "url": "https://www.ldlcarena.com/",
    "ok": true,
-   "message": "2 artiste(s) repéré(s)"
+   "message": "1 artiste(s) repéré(s)"
   }
  ],
  "sources": [
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": true,
-   "message": "57 concert(s) sur 438 événement(s)"
+   "ok": false,
+   "message": "L'agenda de Clermont-Ferrand a répondu 429."
   }
  ]
 }
