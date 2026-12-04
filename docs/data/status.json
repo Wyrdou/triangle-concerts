@@ -1,12 +1,12 @@
 {
- "dernier_scan": "2026-12-04T07:15:36Z",
+ "dernier_scan": "2026-12-04T10:16:02Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 603,
-  "dans_la_zone": 526,
+  "recus": 605,
+  "dans_la_zone": 528,
   "retenus": 123,
   "sans_style": 51
  },
@@ -45,7 +45,7 @@
   ],
   [
    "Metal",
-   16
+   18
   ],
   [
    "French Rap",
@@ -176,8 +176,8 @@
   {
    "nom": "La Coopérative de Mai",
    "url": "https://www.lacoope.org/",
-   "ok": true,
-   "message": "0 artiste(s) repéré(s)"
+   "ok": false,
+   "message": "HTTPError"
   },
   {
    "nom": "Le Fil",
