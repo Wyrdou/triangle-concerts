@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-03T19:15:39Z",
+ "dernier_scan": "2026-12-04T07:15:36Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 548,
-  "dans_la_zone": 483,
-  "retenus": 121,
-  "sans_style": 50
+  "recus": 603,
+  "dans_la_zone": 526,
+  "retenus": 123,
+  "sans_style": 51
  },
  "styles_vus": [
   [
@@ -26,6 +26,14 @@
   [
    "Hip-Hop/Rap",
    48
+  ],
+  [
+   "Arts et culture",
+   42
+  ],
+  [
+   "Concert",
+   42
   ],
   [
    "Dance/Electronic",
@@ -162,14 +170,6 @@
   [
    "Blues",
    2
-  ],
-  [
-   "Country Blues",
-   2
-  ],
-  [
-   "Electronica Mainstream",
-   2
   ]
  ],
  "pages": [
@@ -200,8 +200,8 @@
   {
    "nom": "Bercy",
    "url": "https://www.accorarena.com/fr/",
-   "ok": false,
-   "message": "HTTPError"
+   "ok": true,
+   "message": "1 artiste(s) repéré(s)"
   },
   {
    "nom": "LDLC Arena",
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "87 concert(s) avec la lecture transverse",
+   "message": "88 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 77,
-     "concerts": 71
+     "lus": 78,
+     "concerts": 72
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 139,
+     "lus": 140,
      "concerts": 8
     },
     {
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": false,
-   "message": "L'agenda de Clermont-Ferrand a répondu 429."
+   "ok": true,
+   "message": "56 concert(s) sur 436 événement(s)"
   }
  ]
 }

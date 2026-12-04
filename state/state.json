@@ -1342,6 +1342,17 @@
    "ventes": {},
    "rappels": [],
    "signale": true
+  },
+  "oa-89312185": {
+   "premier_scan": "2026-12-04T07:15:36Z",
+   "ids": [
+    "oa-89312185"
+   ],
+   "date": "2026-12-20",
+   "statut": "rescheduled",
+   "ventes": {},
+   "rappels": [],
+   "signale": true
   }
  },
  "sources_vues": [
