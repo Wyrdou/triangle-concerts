@@ -1,47 +1,6 @@
 {
  "concerts": [
   {
-   "id": "ZkyMmBwZ1A7F-Pd",
-   "ids": [
-    "ZkyMmBwZ1A7F-Pd"
-   ],
-   "titre": "DISIZ",
-   "artistes": [
-    "Disiz"
-   ],
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "salle": "HALLE TONY GARNIER",
-   "salle_id": "rZFSnyZeA1F",
-   "ville": "Lyon",
-   "lat": 45.73224,
-   "lon": 4.824296,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/disiz-billet/idmanif/643508/idtier/18864121",
-   "styles": [
-    "Rock",
-    "Pop",
-    "Hip-Hop/Rap",
-    "Urban"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2025-12-05T17:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
    "id": "oa-68681064",
    "ids": [
     "oa-68681064"
@@ -71,41 +30,6 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-11-09T18:49:49Z",
-   "signale": false
-  },
-  {
-   "id": "oa-92239922",
-   "ids": [
-    "oa-47770720",
-    "oa-92239922"
-   ],
-   "titre": "PACK DUO : Luther + Rounhaa - Lyon - Transbordeur",
-   "artistes": [],
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "salle": "Transbordeur",
-   "salle_id": "oa-39675630",
-   "ville": "Villeurbanne",
-   "lat": 45.783899,
-   "lon": 4.860448,
-   "url": "https://openagenda.com/shotgun/events/92239922_pack-duo-luther-rounhaa-lyon-transbordeur",
-   "styles": [
-    "rap"
-   ],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
   },
   {
@@ -177,11 +101,12 @@
    "signale": true
   },
   {
-   "id": "oa-3583628",
+   "id": "oa-92239922",
    "ids": [
-    "oa-3583628"
+    "oa-3583628",
+    "oa-92239922"
    ],
-   "titre": "ROUNHAA - Lyon - Transbordeur",
+   "titre": "PACK DUO : Luther + Rounhaa - Lyon - Transbordeur",
    "artistes": [],
    "date": "2026-12-05",
    "heure": "20:00",
@@ -190,7 +115,7 @@
    "ville": "Villeurbanne",
    "lat": 45.783899,
    "lon": 4.860448,
-   "url": "https://openagenda.com/shotgun/events/3583628_rounhaa-lyon-transbordeur",
+   "url": "https://openagenda.com/shotgun/events/92239922_pack-duo-luther-rounhaa-lyon-transbordeur",
    "styles": [
     "rap"
    ],
@@ -4257,6 +4182,42 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A7oMbs",
+   "ids": [
+    "ZkyMmBwZ1A7oMbs"
+   ],
+   "titre": "LINLIN",
+   "artistes": [],
+   "date": "2027-11-24",
+   "heure": "20:00",
+   "salle": "RADIANT - BELLEVUE",
+   "salle_id": "rZ6SnyZ6dv",
+   "ville": "Caluire Et Cuire",
+   "lat": 45.797363,
+   "lon": 4.842895,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/linlin-billet/idmanif/681316/idseance/4477631",
+   "styles": [
+    "Hip-Hop/Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-04T16:06:21Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-04T19:15:37Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7o7rF",
