@@ -1,31 +1,31 @@
 {
- "dernier_scan": "2026-12-05T17:14:32Z",
+ "dernier_scan": "2026-12-05T19:15:33Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 601,
-  "dans_la_zone": 523,
-  "retenus": 122,
-  "sans_style": 51
+  "recus": 594,
+  "dans_la_zone": 517,
+  "retenus": 119,
+  "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   159
+   158
   ],
   [
    "Chanson Francaise",
-   154
+   153
   ],
   [
    "Rock",
-   125
+   124
   ],
   [
    "Hip-Hop/Rap",
-   48
+   47
   ],
   [
    "Arts et culture",
@@ -37,7 +37,7 @@
   ],
   [
    "Dance/Electronic",
-   29
+   28
   ],
   [
    "ENM",
@@ -45,7 +45,7 @@
   ],
   [
    "Metal",
-   18
+   17
   ],
   [
    "French Rap",
@@ -65,7 +65,7 @@
   ],
   [
    "Reggae",
-   10
+   9
   ],
   [
    "Jazz",
@@ -73,7 +73,7 @@
   ],
   [
    "Club Dance",
-   9
+   8
   ],
   [
    "Children's Music",
@@ -132,10 +132,6 @@
    3
   ],
   [
-   "rap",
-   3
-  ],
-  [
    "baroque",
    3
   ],
@@ -169,6 +165,10 @@
   ],
   [
    "Country Blues",
+   2
+  ],
+  [
+   "Electronica Mainstream",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "87 concert(s) avec la lecture transverse",
+   "message": "84 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 76,
-     "concerts": 71
+     "concerts": 68
     },
     {
      "terme": "récital",

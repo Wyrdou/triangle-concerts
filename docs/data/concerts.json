@@ -1,74 +1,6 @@
 {
  "concerts": [
   {
-   "id": "ZkyMmBwZ1A78e0J",
-   "ids": [
-    "ZkyMmBwZ1A78e0J"
-   ],
-   "titre": "55ASKY",
-   "artistes": [],
-   "date": "2026-12-05",
-   "heure": "20:00",
-   "salle": "LE SUCRE",
-   "salle_id": "rZ7SnyZa7qh",
-   "ville": "Lyon",
-   "lat": 45.735987,
-   "lon": 4.815583,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/55asky-billet/idmanif/671226/idseance/4402926",
-   "styles": [
-    "Hip-Hop/Rap"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-09-01T15:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
-   "id": "oa-42650186",
-   "ids": [
-    "oa-42650186"
-   ],
-   "titre": "Concert de Noël",
-   "artistes": [],
-   "date": "2026-12-05",
-   "heure": "20:00",
-   "salle": "Glèisa (Sant Dièir)",
-   "salle_id": "oa-89731001",
-   "ville": "Saint-Dier-d'Auvergne",
-   "lat": 45.675841,
-   "lon": 3.482997,
-   "url": "https://openagenda.com/occitan/events/42650186_concert-de-noel-5999973",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Lo CalenDiari",
-    "url": "https://agenda.lodiari.com",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-17"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-17T17:38:22Z",
-   "signale": true
-  },
-  {
    "id": "oa-68681064",
    "ids": [
     "oa-68681064"
@@ -98,41 +30,6 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-11-09T18:49:49Z",
-   "signale": false
-  },
-  {
-   "id": "oa-92239922",
-   "ids": [
-    "oa-3583628",
-    "oa-92239922"
-   ],
-   "titre": "PACK DUO : Luther + Rounhaa - Lyon - Transbordeur",
-   "artistes": [],
-   "date": "2026-12-05",
-   "heure": "20:00",
-   "salle": "Transbordeur",
-   "salle_id": "oa-39675630",
-   "ville": "Villeurbanne",
-   "lat": 45.783899,
-   "lon": 4.860448,
-   "url": "https://openagenda.com/shotgun/events/92239922_pack-duo-luther-rounhaa-lyon-transbordeur",
-   "styles": [
-    "rap"
-   ],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
   },
   {
