@@ -1,39 +1,33 @@
 {
  "concerts": [
   {
-   "id": "ZkyMmBwZ1A7G0G-",
+   "id": "cf-8054413",
    "ids": [
-    "ZkyMmBwZ1A7G0G-",
     "cf-8054413"
    ],
-   "titre": "YANNS",
-   "artistes": [
-    "Yanns"
-   ],
+   "titre": "Yanns | La Coopérative de Mai",
+   "artistes": [],
    "date": "2026-12-06",
-   "heure": "17:00",
-   "salle": "LA COOPERATIVE DE MAI",
-   "salle_id": "rZFSnyZed7e",
-   "ville": "Clermont Ferrand",
-   "lat": 45.788558,
-   "lon": 3.100011,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/yanns-billet/idmanif/657862/idseance/4324321",
+   "heure": "",
+   "salle": "La Coopérative de Mai - Grande salle",
+   "salle_id": "",
+   "ville": "Clermont-Ferrand",
+   "lat": 45.789394,
+   "lon": 3.101705,
+   "url": "",
    "styles": [
-    "Chanson Francaise",
-    "Hip-Hop/Rap",
-    "French Rap"
+    "Arts et culture",
+    "Concert"
    ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-04-29T07:50:30Z"
-    }
-   ],
+   "statut": "",
+   "ventes": [],
    "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
+    "type": "clermont",
+    "nom": "Clermont Auvergne Métropole, Clermont Auvergne Volcans, Département du Puy-de-Dôme",
+    "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
+    "maj": "2026-12-06"
    },
    "raisons": [
     "Rap et hip-hop"
