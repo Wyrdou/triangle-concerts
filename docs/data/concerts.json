@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-68681064",
-   "ids": [
-    "oa-68681064"
-   ],
-   "titre": "OKTOBEOURFEST#3 - Concert des autres lumières",
-   "artistes": [],
-   "date": "2026-12-05",
-   "heure": "20:30",
-   "salle": "Toï Toï Le Zinc",
-   "salle_id": "oa-97116157",
-   "ville": "Villeurbanne",
-   "lat": 45.779709,
-   "lon": 4.877152,
-   "url": "https://openagenda.com/villeurbanne2022/events/68681064_oktobeourfest3-concert-des-autres-lumieres",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Villeurbanne - Agenda culturel",
-    "url": "https://viva.villeurbanne.fr/Agenda/list",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-06"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-09T18:49:49Z",
-   "signale": false
-  },
-  {
    "id": "ZkyMmBwZ1A7G0G-",
    "ids": [
     "ZkyMmBwZ1A7G0G-",
@@ -929,7 +897,7 @@
     "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
     "licence": "Licence Ouverte 2.0",
     "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
-    "maj": "2026-12-05"
+    "maj": "2026-12-06"
    },
    "raisons": [
     "Rap et hip-hop",

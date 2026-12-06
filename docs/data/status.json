@@ -1,23 +1,23 @@
 {
- "dernier_scan": "2026-12-05T19:15:33Z",
+ "dernier_scan": "2026-12-06T01:42:05Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 594,
-  "dans_la_zone": 517,
-  "retenus": 119,
-  "sans_style": 50
+  "recus": 589,
+  "dans_la_zone": 513,
+  "retenus": 118,
+  "sans_style": 49
  },
  "styles_vus": [
   [
    "Pop",
-   158
+   157
   ],
   [
    "Chanson Francaise",
-   153
+   152
   ],
   [
    "Rock",
@@ -29,15 +29,15 @@
   ],
   [
    "Arts et culture",
-   41
+   40
   ],
   [
    "Concert",
-   41
+   40
   ],
   [
    "Dance/Electronic",
-   28
+   27
   ],
   [
    "ENM",
@@ -61,7 +61,7 @@
   ],
   [
    "French Pop",
-   10
+   9
   ],
   [
    "Reggae",
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "84 concert(s) avec la lecture transverse",
+   "message": "83 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 76,
-     "concerts": 68
+     "lus": 72,
+     "concerts": 67
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 138,
+     "lus": 134,
      "concerts": 8
     },
     {
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "54 concert(s) sur 436 événement(s)"
+   "message": "52 concert(s) sur 436 événement(s)"
   }
  ]
 }
