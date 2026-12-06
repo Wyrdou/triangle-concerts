@@ -1,12 +1,12 @@
 {
- "dernier_scan": "2026-12-06T17:11:18Z",
+ "dernier_scan": "2026-12-06T19:15:36Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 590,
-  "dans_la_zone": 514,
+  "recus": 589,
+  "dans_la_zone": 513,
   "retenus": 118,
   "sans_style": 49
  },
@@ -37,7 +37,7 @@
   ],
   [
    "Dance/Electronic",
-   27
+   26
   ],
   [
    "ENM",
@@ -64,20 +64,20 @@
    9
   ],
   [
-   "Reggae",
-   9
-  ],
-  [
    "Jazz",
    9
   ],
   [
-   "Club Dance",
+   "Reggae",
    8
   ],
   [
    "Children's Music",
    8
+  ],
+  [
+   "Club Dance",
+   7
   ],
   [
    "Adult Contemporary",
