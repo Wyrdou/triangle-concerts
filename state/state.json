@@ -1,15 +1,5 @@
 {
  "evenements": {
-  "ZkyMmBwZ1A7F-Pd": {
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "ids": [
-    "ZkyMmBwZ1A7F-Pd"
-   ],
-   "date": "2026-12-04",
-   "statut": "onsale",
-   "ventes": {},
-   "rappels": []
-  },
   "ZkyMmBwZ1A78e0J": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
@@ -580,17 +570,6 @@
    ],
    "date": "2027-06-20",
    "statut": "onsale",
-   "ventes": {},
-   "rappels": []
-  },
-  "oa-92239922": {
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "ids": [
-    "oa-47770720",
-    "oa-92239922"
-   ],
-   "date": "2026-12-04",
-   "statut": "",
    "ventes": {},
    "rappels": []
   },
@@ -1473,5 +1452,5 @@
   ]
  },
  "oa_transverse": true,
- "resume_semaine": "2026-S49"
+ "resume_semaine": "2026-S50"
 }
