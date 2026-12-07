@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-48655190",
-   "ids": [
-    "oa-48655190"
-   ],
-   "titre": "Concert \" Participatif\"",
-   "artistes": [],
-   "date": "2026-12-07",
-   "heure": "14:00",
-   "salle": "Hôpital des Charpennes",
-   "salle_id": "oa-6531197",
-   "ville": "Villeurbanne",
-   "lat": 45.771447,
-   "lon": 4.864625,
-   "url": "https://openagenda.com/anissa-karat/events/48655190_concert-participatif-4188602",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Anissa Karat",
-    "url": "https://anissakarat.conteuse.pro/",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "signale": false
-  },
-  {
    "id": "oa-47267211",
    "ids": [
     "oa-47267211"
@@ -107,8 +75,7 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
-    "cf-8054438"
+    "ZkyMmBwZ1A7G3bI"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -186,8 +153,7 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
+    "ZkyMmBwZ1A71Fx8"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -261,6 +227,38 @@
    ],
    "premier_scan": "2026-11-04T16:21:12Z",
    "signale": false
+  },
+  {
+   "id": "oa-2114480",
+   "ids": [
+    "oa-2114480"
+   ],
+   "titre": "Concert Au Bonheur Des Notes",
+   "artistes": [],
+   "date": "2026-12-12",
+   "heure": "15:00",
+   "salle": "EHPAD les grillons Pélussin",
+   "salle_id": "oa-96616570",
+   "ville": "Pélussin",
+   "lat": 45.42266,
+   "lon": 4.677779,
+   "url": "https://openagenda.com/au-bonheur-des-notes/events/2114480_concert-au-bonheur-des-notes",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Au Bonheur Des Notes",
+    "url": "https://openagenda.com/au-bonheur-des-notes",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-07"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-07T21:55:03Z",
+   "signale": true
   },
   {
    "id": "oa-20835627",
@@ -2139,8 +2137,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -2398,6 +2395,45 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A7oYpp",
+   "ids": [
+    "ZkyMmBwZ1A7oYpp"
+   ],
+   "titre": "SDM",
+   "artistes": [
+    "SDM"
+   ],
+   "date": "2027-04-03",
+   "heure": "20:00",
+   "salle": "ZENITH D'AUVERGNE",
+   "salle_id": "rZFSnyZAa1a",
+   "ville": "Cournon D Auvergne",
+   "lat": 45.742359,
+   "lon": 3.196579,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/sdm-billet/idmanif/680905/idseance/4470596",
+   "styles": [
+    "Hip-Hop/Rap",
+    "French Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-07T11:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-07T21:55:03Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7Cax6",
@@ -2729,8 +2765,7 @@
   {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
-    "ZkyMmBwZ1A7awfU",
-    "cf-7673046"
+    "ZkyMmBwZ1A7awfU"
    ],
    "titre": "HIBA TAWAJI INVITE IBRAHIM MAALOUF",
    "artistes": [],
