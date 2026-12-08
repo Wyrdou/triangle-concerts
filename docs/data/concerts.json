@@ -2432,6 +2432,42 @@
    "signale": false
   },
   {
+   "id": "ZkyMmBwZ1A73Zxf",
+   "ids": [
+    "ZkyMmBwZ1A73Zxf"
+   ],
+   "titre": "LESRAM",
+   "artistes": [],
+   "date": "2027-04-03",
+   "heure": "20:00",
+   "salle": "LE SUCRE",
+   "salle_id": "rZ7SnyZa7qh",
+   "ville": "Lyon",
+   "lat": 45.735987,
+   "lon": 4.815583,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/lesram-billet/idmanif/681654/idseance/4480894",
+   "styles": [
+    "Hip-Hop/Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-08T12:01:46Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-08T19:15:36Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7oYpp",
    "ids": [
     "ZkyMmBwZ1A7oYpp"
@@ -4190,6 +4226,45 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A7oz_J",
+   "ids": [
+    "ZkyMmBwZ1A7oz_J"
+   ],
+   "titre": "MICHEL JONASZ",
+   "artistes": [
+    "Michel Jonasz"
+   ],
+   "date": "2027-11-27",
+   "heure": "20:30",
+   "salle": "MAISON DE LA CULTURE",
+   "salle_id": "rZ6SnyZFAe",
+   "ville": "Clermont Ferrand",
+   "lat": 45.770745,
+   "lon": 3.086107,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/michel-jonasz-billet/idmanif/681537/idseance/4478666",
+   "styles": [
+    "Chanson Francaise",
+    "Jazz"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-08T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-08T19:15:36Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7oOx8",

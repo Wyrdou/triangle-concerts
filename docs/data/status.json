@@ -1,13 +1,13 @@
 {
- "dernier_scan": "2026-12-08T07:15:36Z",
+ "dernier_scan": "2026-12-08T19:15:36Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 588,
-  "dans_la_zone": 511,
-  "retenus": 119,
+  "recus": 598,
+  "dans_la_zone": 515,
+  "retenus": 121,
   "sans_style": 50
  },
  "styles_vus": [
@@ -17,15 +17,15 @@
   ],
   [
    "Chanson Francaise",
-   151
+   152
   ],
   [
    "Rock",
-   123
+   124
   ],
   [
    "Hip-Hop/Rap",
-   47
+   48
   ],
   [
    "Arts et culture",
@@ -60,12 +60,12 @@
    11
   ],
   [
-   "French Pop",
-   9
+   "Jazz",
+   10
   ],
   [
-   "Jazz",
-   9
+   "French Pop",
+   8
   ],
   [
    "Reggae",
@@ -112,8 +112,20 @@
    4
   ],
   [
+   "baroque",
+   4
+  ],
+  [
    "chanson",
    4
+  ],
+  [
+   "Theatre",
+   3
+  ],
+  [
+   "Musical",
+   3
   ],
   [
    "Singer-Songwriter",
@@ -132,24 +144,12 @@
    3
   ],
   [
-   "baroque",
-   3
-  ],
-  [
    "Loire",
    3
   ],
   [
    "Chanson",
    3
-  ],
-  [
-   "Theatre",
-   2
-  ],
-  [
-   "Musical",
-   2
   ],
   [
    "International Pop",
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "85 concert(s) avec la lecture transverse",
+   "message": "86 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 74,
-     "concerts": 69
+     "lus": 75,
+     "concerts": 70
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 135,
+     "lus": 140,
      "concerts": 8
     },
     {
