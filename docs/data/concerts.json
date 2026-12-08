@@ -75,7 +75,8 @@
   {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
-    "ZkyMmBwZ1A7G3bI"
+    "ZkyMmBwZ1A7G3bI",
+    "cf-8054438"
    ],
    "titre": "PICHE",
    "artistes": [
@@ -153,7 +154,8 @@
   {
    "id": "ZkyMmBwZ1A71Fx8",
    "ids": [
-    "ZkyMmBwZ1A71Fx8"
+    "ZkyMmBwZ1A71Fx8",
+    "cf-8054462"
    ],
    "titre": "THE AMY WINEHOUSE BAND",
    "artistes": [
@@ -721,6 +723,38 @@
    "signale": false
   },
   {
+   "id": "oa-84183435",
+   "ids": [
+    "oa-84183435"
+   ],
+   "titre": "Noël éthiopien",
+   "artistes": [],
+   "date": "2027-01-16",
+   "heure": "18:00",
+   "salle": "CCVA - Centre Culturel et de la Vie Associative",
+   "salle_id": "oa-54691858",
+   "ville": "Villeurbanne",
+   "lat": 45.767893,
+   "lon": 4.887866,
+   "url": "https://openagenda.com/wikilleurbanne/events/84183435_noel-ethiopien-7059052",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Wikilleurbanne",
+    "url": "https://www.wikilleurbanne.fr/?PagePrincipale",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-08"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-08T07:15:36Z",
+   "signale": true
+  },
+  {
    "id": "oa-65028691",
    "ids": [
     "oa-65028691"
@@ -854,7 +888,7 @@
     "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
     "licence": "Licence Ouverte 2.0",
     "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
-    "maj": "2026-12-07"
+    "maj": "2026-12-08"
    },
    "raisons": [
     "Rap et hip-hop",
@@ -2137,7 +2171,8 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE"
+    "ZkyMmBwZ1A7CaAE",
+    "cf-8018131"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -2765,7 +2800,8 @@
   {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
-    "ZkyMmBwZ1A7awfU"
+    "ZkyMmBwZ1A7awfU",
+    "cf-7673046"
    ],
    "titre": "HIBA TAWAJI INVITE IBRAHIM MAALOUF",
    "artistes": [],
