@@ -1,27 +1,27 @@
 {
- "dernier_scan": "2026-12-09T19:15:37Z",
+ "dernier_scan": "2026-12-09T23:28:15Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 600,
-  "dans_la_zone": 516,
+  "recus": 595,
+  "dans_la_zone": 512,
   "retenus": 121,
   "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   155
-  ],
-  [
-   "Chanson Francaise",
    154
   ],
   [
+   "Chanson Francaise",
+   152
+  ],
+  [
    "Rock",
-   122
+   121
   ],
   [
    "Hip-Hop/Rap",
@@ -29,11 +29,11 @@
   ],
   [
    "Arts et culture",
-   39
+   37
   ],
   [
    "Concert",
-   39
+   37
   ],
   [
    "Dance/Electronic",
@@ -215,7 +215,7 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "86 concert(s) avec la lecture transverse",
+   "message": "85 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
@@ -225,8 +225,8 @@
     },
     {
      "terme": "récital",
-     "lus": 2,
-     "concerts": 2
+     "lus": 1,
+     "concerts": 1
     },
     {
      "terme": "showcase",
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "50 concert(s) sur 403 événement(s)"
+   "message": "48 concert(s) sur 403 événement(s)"
   }
  ]
 }
