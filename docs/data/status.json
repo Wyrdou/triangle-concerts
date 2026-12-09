@@ -1,27 +1,27 @@
 {
- "dernier_scan": "2026-12-09T07:15:36Z",
+ "dernier_scan": "2026-12-09T19:15:37Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 598,
-  "dans_la_zone": 515,
+  "recus": 600,
+  "dans_la_zone": 516,
   "retenus": 121,
   "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   156
+   155
   ],
   [
    "Chanson Francaise",
-   152
+   154
   ],
   [
    "Rock",
-   124
+   122
   ],
   [
    "Hip-Hop/Rap",
@@ -57,7 +57,7 @@
   ],
   [
    "Alternative Rock",
-   11
+   10
   ],
   [
    "Jazz",
@@ -128,6 +128,14 @@
    3
   ],
   [
+   "Blues",
+   3
+  ],
+  [
+   "Country Blues",
+   3
+  ],
+  [
    "Singer-Songwriter",
    3
   ],
@@ -157,14 +165,6 @@
   ],
   [
    "Pop Rock",
-   2
-  ],
-  [
-   "Blues",
-   2
-  ],
-  [
-   "Country Blues",
    2
   ],
   [
@@ -220,8 +220,8 @@
    "recherches": [
     {
      "terme": "concert",
-     "lus": 75,
-     "concerts": 70
+     "lus": 76,
+     "concerts": 71
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 140,
+     "lus": 141,
      "concerts": 8
     },
     {
@@ -300,8 +300,8 @@
     },
     {
      "terme": "Jungle",
-     "lus": 1,
-     "concerts": 1
+     "lus": 0,
+     "concerts": 0
     },
     {
      "terme": "Vulfpeck",

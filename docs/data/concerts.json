@@ -1,78 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-47267211",
-   "ids": [
-    "oa-47267211"
-   ],
-   "titre": "Le livre de la jungle : projection de Noël",
-   "artistes": [],
-   "date": "2026-12-09",
-   "heure": "14:30",
-   "salle": "Maison du livre, de l'image et du son",
-   "salle_id": "oa-59158404",
-   "ville": "Villeurbanne",
-   "lat": 45.768033,
-   "lon": 4.887698,
-   "url": "https://openagenda.com/test-villeurbanne/events/47267211_le-livre-de-la-jungle-projection-de-noel",
-   "styles": [
-    "cinéma",
-    "jeune public",
-    "3-5 ans",
-    "6-7 ans",
-    "8-9 ans",
-    "ados +10 ans",
-    "adultes"
-   ],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Test Villeurbanne",
-    "url": "https://openagenda.com/test-villeurbanne",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-08-06"
-   },
-   "raisons": [
-    "Jungle"
-   ],
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "signale": false
-  },
-  {
-   "id": "oa-64424655",
-   "ids": [
-    "oa-64424655"
-   ],
-   "titre": "S FESTIVAL 2026",
-   "artistes": [],
-   "date": "2026-12-09",
-   "heure": "18:00",
-   "salle": "Lieu",
-   "salle_id": "oa-87309325",
-   "ville": "Lyon",
-   "lat": 45.746274,
-   "lon": 4.8222,
-   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "signale": false
-  },
-  {
    "id": "ZkyMmBwZ1A7G3bI",
    "ids": [
     "ZkyMmBwZ1A7G3bI",
@@ -110,6 +38,38 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
+   "signale": false
+  },
+  {
+   "id": "oa-64424655",
+   "ids": [
+    "oa-64424655"
+   ],
+   "titre": "S FESTIVAL 2026",
+   "artistes": [],
+   "date": "2026-12-10",
+   "heure": "18:00",
+   "salle": "Lieu",
+   "salle_id": "oa-87309325",
+   "ville": "Lyon",
+   "lat": 45.746274,
+   "lon": 4.8222,
+   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Shotgun",
+    "url": "https://shotgun.live/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-10-05"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
   },
   {
@@ -4113,6 +4073,45 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A78Ivt",
+   "ids": [
+    "ZkyMmBwZ1A78Ivt"
+   ],
+   "titre": "FANTASTIC NEGRITO",
+   "artistes": [
+    "Fantastic Negrito"
+   ],
+   "date": "2027-11-14",
+   "heure": "20:00",
+   "salle": "LE TRANSBORDEUR",
+   "salle_id": "rZ6SnyZ6A6",
+   "ville": "Villeurbanne",
+   "lat": 45.778753,
+   "lon": 4.859536,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/fantastic-negrito-billet/idmanif/673454/idseance/4428069",
+   "styles": [
+    "Blues",
+    "Country Blues"
+   ],
+   "statut": "offsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-11T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-09T19:15:37Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7oMbs",
