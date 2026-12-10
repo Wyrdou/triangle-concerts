@@ -1,12 +1,12 @@
 {
- "dernier_scan": "2026-12-09T23:28:15Z",
+ "dernier_scan": "2026-12-10T07:15:36Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 595,
-  "dans_la_zone": 512,
+  "recus": 598,
+  "dans_la_zone": 514,
   "retenus": 121,
   "sans_style": 50
  },
@@ -29,11 +29,11 @@
   ],
   [
    "Arts et culture",
-   37
+   39
   ],
   [
    "Concert",
-   37
+   39
   ],
   [
    "Dance/Electronic",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 141,
+     "lus": 140,
      "concerts": 8
     },
     {
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "48 concert(s) sur 403 événement(s)"
+   "message": "51 concert(s) sur 409 événement(s)"
   }
  ]
 }
