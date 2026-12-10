@@ -1,75 +1,38 @@
 {
  "concerts": [
   {
-   "id": "ZkyMmBwZ1A7G3bI",
+   "id": "cf-8054438",
    "ids": [
-    "ZkyMmBwZ1A7G3bI",
     "cf-8054438"
    ],
-   "titre": "PICHE",
-   "artistes": [
-    "Piche"
-   ],
+   "titre": "PICHE | La Coopérative de Mai",
+   "artistes": [],
    "date": "2026-12-10",
-   "heure": "20:00",
-   "salle": "LA COOPERATIVE DE MAI",
-   "salle_id": "rZFSnyZed7e",
-   "ville": "Clermont Ferrand",
-   "lat": 45.788558,
-   "lon": 3.100011,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/piche-billet/idmanif/655717/idtier/18864121",
+   "heure": "",
+   "salle": "La Coopérative de Mai - Grande salle",
+   "salle_id": "",
+   "ville": "Clermont-Ferrand",
+   "lat": 45.789394,
+   "lon": 3.101705,
+   "url": "",
    "styles": [
-    "Hip-Hop/Rap",
-    "French Rap"
+    "Arts et culture",
+    "Concert"
    ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-04-29T15:00:00Z"
-    }
-   ],
+   "statut": "",
+   "ventes": [],
    "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
+    "type": "clermont",
+    "nom": "Clermont Auvergne Métropole, Clermont Auvergne Volcans, Département du Puy-de-Dôme",
+    "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
+    "maj": "2026-12-10"
    },
    "raisons": [
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
-   "id": "oa-64424655",
-   "ids": [
-    "oa-64424655"
-   ],
-   "titre": "S FESTIVAL 2026",
-   "artistes": [],
-   "date": "2026-12-10",
-   "heure": "18:00",
-   "salle": "Lieu",
-   "salle_id": "oa-87309325",
-   "ville": "Lyon",
-   "lat": 45.746274,
-   "lon": 4.8222,
-   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
   },
   {
@@ -109,6 +72,38 @@
     "Jazz et blues"
    ],
    "premier_scan": "2026-11-02T15:45:39Z",
+   "signale": false
+  },
+  {
+   "id": "oa-64424655",
+   "ids": [
+    "oa-64424655"
+   ],
+   "titre": "S FESTIVAL 2026",
+   "artistes": [],
+   "date": "2026-12-11",
+   "heure": "18:00",
+   "salle": "Lieu",
+   "salle_id": "oa-87309325",
+   "ville": "Lyon",
+   "lat": 45.746274,
+   "lon": 4.8222,
+   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Shotgun",
+    "url": "https://shotgun.live/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-10-05"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
   },
   {
@@ -2646,6 +2641,45 @@
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73eZk",
+   "ids": [
+    "ZkyMmBwZ1A73eZk"
+   ],
+   "titre": "LEMOFIL",
+   "artistes": [
+    "Lémofil"
+   ],
+   "date": "2027-04-22",
+   "heure": "20:00",
+   "salle": "LE TRANSBORDEUR",
+   "salle_id": "rZ6SnyZ6A6",
+   "ville": "Villeurbanne",
+   "lat": 45.778753,
+   "lon": 4.859536,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/lemofil-billet/idmanif/681807/idseance/4482006",
+   "styles": [
+    "Hip-Hop/Rap",
+    "French Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-10T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-10T19:15:40Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7u00M",
