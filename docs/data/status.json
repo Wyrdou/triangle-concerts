@@ -1,27 +1,27 @@
 {
- "dernier_scan": "2026-12-11T07:15:37Z",
+ "dernier_scan": "2026-12-11T19:15:39Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 591,
-  "dans_la_zone": 511,
-  "retenus": 121,
+  "recus": 585,
+  "dans_la_zone": 507,
+  "retenus": 120,
   "sans_style": 50
  },
  "styles_vus": [
   [
    "Pop",
-   154
+   152
   ],
   [
    "Chanson Francaise",
-   151
+   147
   ],
   [
    "Rock",
-   121
+   120
   ],
   [
    "Hip-Hop/Rap",
@@ -29,11 +29,11 @@
   ],
   [
    "Arts et culture",
-   37
+   38
   ],
   [
    "Concert",
-   37
+   38
   ],
   [
    "Dance/Electronic",
@@ -41,7 +41,7 @@
   ],
   [
    "ENM",
-   24
+   23
   ],
   [
    "Metal",
@@ -61,7 +61,7 @@
   ],
   [
    "Jazz",
-   10
+   9
   ],
   [
    "French Pop",
@@ -100,10 +100,6 @@
    4
   ],
   [
-   "R&B",
-   4
-  ],
-  [
    "Alternative",
    4
   ],
@@ -133,6 +129,10 @@
   ],
   [
    "Country Blues",
+   3
+  ],
+  [
+   "R&B",
    3
   ],
   [
@@ -220,7 +220,7 @@
    "recherches": [
     {
      "terme": "concert",
-     "lus": 75,
+     "lus": 76,
      "concerts": 70
     },
     {
@@ -235,12 +235,12 @@
     },
     {
      "terme": "dj set",
-     "lus": 4,
+     "lus": 3,
      "concerts": 2
     },
     {
      "terme": "festival de musique",
-     "lus": 137,
+     "lus": 134,
      "concerts": 8
     },
     {

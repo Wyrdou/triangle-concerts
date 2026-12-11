@@ -1,113 +1,36 @@
 {
  "concerts": [
   {
-   "id": "rZ7SnyZ1A7A40I",
+   "id": "cf-8054462",
    "ids": [
-    "rZ7SnyZ1A7A40I"
+    "cf-8054462"
    ],
-   "titre": "GAËTAN ROUSSEL - GAETAN ROUSSEL",
-   "artistes": [
-    "Gaetan Roussel"
-   ],
-   "date": "2026-12-11",
-   "heure": "20:00",
-   "salle": "ZENITH D'AUVERGNE",
-   "salle_id": "rZFSnyZAa1a",
-   "ville": "Cournon D Auvergne",
-   "lat": 45.742359,
-   "lon": 3.196579,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/gaetan-roussel-billet/idmanif/634011/idtier/18864121",
-   "styles": [
-    "Chanson Francaise",
-    "Jazz"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2025-09-05T09:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "Jazz et blues"
-   ],
-   "premier_scan": "2026-11-02T15:45:39Z",
-   "signale": false
-  },
-  {
-   "id": "oa-64424655",
-   "ids": [
-    "oa-64424655"
-   ],
-   "titre": "S FESTIVAL 2026",
+   "titre": "The Amy Winehouse Band | La Coopérative de Mai",
    "artistes": [],
    "date": "2026-12-11",
-   "heure": "18:00",
-   "salle": "Lieu",
-   "salle_id": "oa-87309325",
-   "ville": "Lyon",
-   "lat": 45.746274,
-   "lon": 4.8222,
-   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
-   "styles": [],
+   "heure": "",
+   "salle": "La Coopérative de Mai - Grande salle",
+   "salle_id": "",
+   "ville": "Clermont-Ferrand",
+   "lat": 45.789394,
+   "lon": 3.101705,
+   "url": "",
+   "styles": [
+    "Arts et culture",
+    "Concert"
+   ],
    "statut": "",
    "ventes": [],
    "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
+    "type": "clermont",
+    "nom": "Clermont Auvergne Métropole, Clermont Auvergne Volcans, Département du Puy-de-Dôme",
+    "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
     "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
+    "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
+    "maj": "2026-12-11"
    },
    "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "signale": false
-  },
-  {
-   "id": "ZkyMmBwZ1A71Fx8",
-   "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
-   ],
-   "titre": "THE AMY WINEHOUSE BAND",
-   "artistes": [
-    "The Amy Winehouse Band"
-   ],
-   "date": "2026-12-11",
-   "heure": "20:00",
-   "salle": "LA COOPERATIVE DE MAI",
-   "salle_id": "rZFSnyZed7e",
-   "ville": "Clermont Ferrand",
-   "lat": 45.788558,
-   "lon": 3.100011,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/the-amy-winehouse-band-billet/idmanif/651625/idtier/18864121",
-   "styles": [
-    "R&B",
-    "Pop",
-    "Pop Vocal"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2026-03-04T09:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "R&B, soul et funk"
+    "Jazz et blues"
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
@@ -244,6 +167,38 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-11-06T07:15:39Z",
+   "signale": false
+  },
+  {
+   "id": "oa-64424655",
+   "ids": [
+    "oa-64424655"
+   ],
+   "titre": "S FESTIVAL 2026",
+   "artistes": [],
+   "date": "2026-12-12",
+   "heure": "18:00",
+   "salle": "Lieu",
+   "salle_id": "oa-87309325",
+   "ville": "Lyon",
+   "lat": 45.746274,
+   "lon": 4.8222,
+   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Shotgun",
+    "url": "https://shotgun.live/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-10-05"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
   },
   {
@@ -390,7 +345,7 @@
    "ville": "Villeurbanne",
    "lat": 45.778753,
    "lon": 4.859536,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/fff-billet/idmanif/645333/idtier/18864121",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/fff-billet/idmanif/645333/idseance/4236329",
    "styles": [
     "Rock",
     "Pop",
@@ -4094,7 +4049,7 @@
     "Blues",
     "Country Blues"
    ],
-   "statut": "offsale",
+   "statut": "onsale",
    "ventes": [
     {
      "type": "publique",
