@@ -35,7 +35,8 @@
   "ZkyMmBwZ1A7FPx9": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
-    "ZkyMmBwZ1A7FPx9"
+    "ZkyMmBwZ1A7FPx9",
+    "cf-7796516"
    ],
    "date": "2027-01-21",
    "statut": "rescheduled",
@@ -1330,6 +1331,17 @@
    ],
    "date": "2027-04-22",
    "statut": "onsale",
+   "ventes": {},
+   "rappels": [],
+   "signale": true
+  },
+  "oa-88627739": {
+   "premier_scan": "2026-12-12T07:15:37Z",
+   "ids": [
+    "oa-88627739"
+   ],
+   "date": "2027-01-16",
+   "statut": "",
    "ventes": {},
    "rappels": [],
    "signale": true

@@ -563,6 +563,38 @@
    "signale": false
   },
   {
+   "id": "oa-88627739",
+   "ids": [
+    "oa-88627739"
+   ],
+   "titre": "Concert Interchorale",
+   "artistes": [],
+   "date": "2027-01-16",
+   "heure": "20:00",
+   "salle": "CCVA",
+   "salle_id": "oa-69833145",
+   "ville": "Villeurbanne",
+   "lat": 45.767893,
+   "lon": 4.887866,
+   "url": "https://openagenda.com/wikilleurbanne/events/88627739_concert-interchorale",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Wikilleurbanne",
+    "url": "https://www.wikilleurbanne.fr/?PagePrincipale",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-12"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-12T07:15:37Z",
+   "signale": true
+  },
+  {
    "id": "oa-84183435",
    "ids": [
     "oa-84183435"
@@ -629,7 +661,8 @@
   {
    "id": "ZkyMmBwZ1A7FPx9",
    "ids": [
-    "ZkyMmBwZ1A7FPx9"
+    "ZkyMmBwZ1A7FPx9",
+    "cf-7796516"
    ],
    "titre": "ZAMDANE",
    "artistes": [
@@ -699,42 +732,6 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
-   "signale": false
-  },
-  {
-   "id": "cf-7796516",
-   "ids": [
-    "cf-7796516"
-   ],
-   "titre": "Zamdane | La Coopérative de mai",
-   "artistes": [],
-   "date": "2027-01-27",
-   "heure": "",
-   "salle": "La Coopérative de mai - Grande salle",
-   "salle_id": "",
-   "ville": "Clermont-Ferrand",
-   "lat": 45.788095,
-   "lon": 3.100285,
-   "url": "https://www.arachnee-concerts.com/",
-   "styles": [
-    "Arts et culture",
-    "Concert"
-   ],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "clermont",
-    "nom": "Clermont Auvergne Métropole, Clermont Auvergne Volcans, Département du Puy-de-Dôme",
-    "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
-    "maj": "2026-12-12"
-   },
-   "raisons": [
-    "Rap et hip-hop",
-    "R&B, soul et funk"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
   },
   {
@@ -2227,7 +2224,7 @@
     "url": "https://www.cmf-musique.org",
     "licence": "Licence Ouverte 2.0",
     "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-09-02"
+    "maj": "2026-12-12"
    },
    "raisons": [
     "Style non renseigné"
