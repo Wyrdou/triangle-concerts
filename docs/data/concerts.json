@@ -39,134 +39,6 @@
    "signale": false
   },
   {
-   "id": "oa-2114480",
-   "ids": [
-    "oa-2114480"
-   ],
-   "titre": "Concert Au Bonheur Des Notes",
-   "artistes": [],
-   "date": "2026-12-12",
-   "heure": "15:00",
-   "salle": "EHPAD les grillons Pélussin",
-   "salle_id": "oa-96616570",
-   "ville": "Pélussin",
-   "lat": 45.42266,
-   "lon": 4.677779,
-   "url": "https://openagenda.com/au-bonheur-des-notes/events/2114480_concert-au-bonheur-des-notes",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Au Bonheur Des Notes",
-    "url": "https://openagenda.com/au-bonheur-des-notes",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-07"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-07T21:55:03Z",
-   "signale": true
-  },
-  {
-   "id": "oa-20835627",
-   "ids": [
-    "oa-20835627"
-   ],
-   "titre": "Concert de Noël de l’École de musique",
-   "artistes": [],
-   "date": "2026-12-12",
-   "heure": "16:00",
-   "salle": "Salle Georges Brassens,",
-   "salle_id": "oa-16601281",
-   "ville": "Saint-Germain-au-Mont-d'Or",
-   "lat": 45.885543,
-   "lon": 4.80188,
-   "url": "https://openagenda.com/saint-germain-au-mont-dor/events/20835627_concert-de-noel-de-lecole-de-musique-958787",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Saint-Germain-au-Mont-d'Or",
-    "url": "https://www.saintgermainaumontdor.org/",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-25"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-25T18:39:30Z",
-   "signale": true
-  },
-  {
-   "id": "oa-74061821",
-   "ids": [
-    "oa-74061821"
-   ],
-   "titre": "Concert de Sainte-Cécile 2026 à l'occasion des 20 ans de l'alliance entre l'UAO et la SAF",
-   "artistes": [],
-   "date": "2026-12-12",
-   "heure": "20:00",
-   "salle": "Eglise du Mas",
-   "salle_id": "oa-24739333",
-   "ville": "FIRMINY",
-   "lat": 45.392119,
-   "lon": 4.292555,
-   "url": "https://openagenda.com/cmf/events/74061821_concert-de-sainte-cecile-2026-a-loccasion-des-20-ans-de-lalliance-entre-luao-et-la-saf",
-   "styles": [],
-   "statut": "rescheduled",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Confédération Musicale de France",
-    "url": "https://www.cmf-musique.org",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-07"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-06T07:15:39Z",
-   "signale": false
-  },
-  {
-   "id": "oa-64424655",
-   "ids": [
-    "oa-64424655"
-   ],
-   "titre": "S FESTIVAL 2026",
-   "artistes": [],
-   "date": "2026-12-12",
-   "heure": "18:00",
-   "salle": "Lieu",
-   "salle_id": "oa-87309325",
-   "ville": "Lyon",
-   "lat": 45.746274,
-   "lon": 4.8222,
-   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "signale": false
-  },
-  {
    "id": "oa-64038",
    "ids": [
     "oa-64038"
@@ -229,6 +101,38 @@
    ],
    "premier_scan": "2026-11-30T19:15:38Z",
    "signale": true
+  },
+  {
+   "id": "oa-64424655",
+   "ids": [
+    "oa-64424655"
+   ],
+   "titre": "S FESTIVAL 2026",
+   "artistes": [],
+   "date": "2026-12-13",
+   "heure": "18:00",
+   "salle": "Lieu",
+   "salle_id": "oa-87309325",
+   "ville": "Lyon",
+   "lat": 45.746274,
+   "lon": 4.8222,
+   "url": "https://openagenda.com/shotgun/events/64424655_s-festival-2026",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Shotgun",
+    "url": "https://shotgun.live/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-10-05"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-11-02T20:46:07Z",
+   "signale": false
   },
   {
    "id": "oa-38221149",
