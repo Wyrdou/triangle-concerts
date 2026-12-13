@@ -1,16 +1,5 @@
 {
  "evenements": {
-  "ZkyMmBwZ1A71Fx8": {
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "ids": [
-    "ZkyMmBwZ1A71Fx8",
-    "cf-8054462"
-   ],
-   "date": "2026-12-11",
-   "statut": "",
-   "ventes": {},
-   "rappels": []
-  },
   "ZkyMmBwZ1A7FUGt": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
@@ -449,16 +438,6 @@
    ],
    "date": "2027-05-04",
    "statut": "rescheduled",
-   "ventes": {},
-   "rappels": []
-  },
-  "rZ7SnyZ1A7A40I": {
-   "premier_scan": "2026-11-02T15:45:39Z",
-   "ids": [
-    "rZ7SnyZ1A7A40I"
-   ],
-   "date": "2026-12-11",
-   "statut": "onsale",
    "ventes": {},
    "rappels": []
   },
@@ -1460,5 +1439,5 @@
   ]
  },
  "oa_transverse": true,
- "resume_semaine": "2026-S50"
+ "resume_semaine": "2026-S51"
 }
