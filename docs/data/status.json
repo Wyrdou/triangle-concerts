@@ -1,5 +1,5 @@
 {
- "dernier_scan": "2026-12-13T00:09:35Z",
+ "dernier_scan": "2026-12-13T07:15:38Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
@@ -207,7 +207,7 @@
    "nom": "LDLC Arena",
    "url": "https://www.ldlcarena.com/",
    "ok": true,
-   "message": "1 artiste(s) repéré(s)"
+   "message": "0 artiste(s) repéré(s)"
   }
  ],
  "sources": [
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "52 concert(s) sur 414 événement(s)"
+   "message": "52 concert(s) sur 401 événement(s)"
   }
  ]
 }
