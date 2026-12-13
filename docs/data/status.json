@@ -1,19 +1,19 @@
 {
- "dernier_scan": "2026-12-13T07:15:38Z",
+ "dernier_scan": "2026-12-13T19:15:38Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 580,
-  "dans_la_zone": 497,
-  "retenus": 115,
-  "sans_style": 48
+  "recus": 575,
+  "dans_la_zone": 492,
+  "retenus": 112,
+  "sans_style": 45
  },
  "styles_vus": [
   [
    "Pop",
-   149
+   148
   ],
   [
    "Chanson Francaise",
@@ -21,7 +21,7 @@
   ],
   [
    "Rock",
-   118
+   117
   ],
   [
    "Hip-Hop/Rap",
@@ -108,10 +108,6 @@
    4
   ],
   [
-   "baroque",
-   4
-  ],
-  [
    "chanson",
    4
   ],
@@ -152,6 +148,10 @@
    3
   ],
   [
+   "baroque",
+   3
+  ],
+  [
    "Loire",
    3
   ],
@@ -168,7 +168,7 @@
    2
   ],
   [
-   "Noël",
+   "rap",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "81 concert(s) avec la lecture transverse",
+   "message": "77 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 72,
-     "concerts": 67
+     "lus": 69,
+     "concerts": 64
     },
     {
      "terme": "récital",
@@ -241,7 +241,7 @@
     {
      "terme": "festival de musique",
      "lus": 131,
-     "concerts": 8
+     "concerts": 7
     },
     {
      "terme": "musiques actuelles",
