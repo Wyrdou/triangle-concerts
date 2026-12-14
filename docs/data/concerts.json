@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-38221149",
-   "ids": [
-    "oa-38221149"
-   ],
-   "titre": "Concert solidaire",
-   "artistes": [],
-   "date": "2026-12-14",
-   "heure": "20:00",
-   "salle": "Amphithéâtre Capelle",
-   "salle_id": "oa-45909893",
-   "ville": "Villeurbanne",
-   "lat": 45.783716,
-   "lon": 4.880548,
-   "url": "https://openagenda.com/villeurbanne2022/events/38221149_concert-solidaire-3357076",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Villeurbanne - Agenda culturel",
-    "url": "https://viva.villeurbanne.fr/Agenda/list",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-22"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-23T19:15:35Z",
-   "signale": true
-  },
-  {
    "id": "oa-41993764",
    "ids": [
     "oa-41993764"
@@ -725,6 +693,42 @@
    ],
    "premier_scan": "2026-11-03T15:04:08Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A737vY",
+   "ids": [
+    "ZkyMmBwZ1A737vY"
+   ],
+   "titre": "SHEZLONG ET FLAQ",
+   "artistes": [],
+   "date": "2027-02-12",
+   "heure": "20:08",
+   "salle": "LA BAIE DES SINGES",
+   "salle_id": "rZ7SnyZaeL7",
+   "ville": "Cournon D'auvergne",
+   "lat": 45.739653,
+   "lon": 3.195447,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/shezlong-et-flaq-billet/idmanif/682209/idseance/4484070",
+   "styles": [
+    "Jazz"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-11T10:29:10Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7uZGo",
@@ -1550,6 +1554,42 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73A7K",
+   "ids": [
+    "ZkyMmBwZ1A73A7K"
+   ],
+   "titre": "ANTOINE BACHEROT ET NICOLAS GARDEL",
+   "artistes": [],
+   "date": "2027-03-20",
+   "heure": "20:08",
+   "salle": "LA BAIE DES SINGES",
+   "salle_id": "rZ7SnyZaeL7",
+   "ville": "Cournon D'auvergne",
+   "lat": 45.739653,
+   "lon": 3.195447,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/antoine-bacherot-et-nicolas-gardel-billet/idmanif/682305/idseance/4485113",
+   "styles": [
+    "Jazz"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-14T17:54:05Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
   },
   {
    "id": "oa-86691749",
@@ -2517,6 +2557,42 @@
    "signale": false
   },
   {
+   "id": "ZkyMmBwZ1A73AAN",
+   "ids": [
+    "ZkyMmBwZ1A73AAN"
+   ],
+   "titre": "ORCHESTRE NATIONAL DE JAZZ",
+   "artistes": [],
+   "date": "2027-05-09",
+   "heure": "17:07",
+   "salle": "LA BAIE DES SINGES",
+   "salle_id": "rZ7SnyZaeL7",
+   "ville": "Cournon D'auvergne",
+   "lat": 45.739653,
+   "lon": 3.195447,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/orchestre-national-de-jazz-billet/idmanif/682319/idseance/4485163",
+   "styles": [
+    "Jazz"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-14T17:52:30Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
    "id": "oa-42159614",
    "ids": [
     "oa-42159614"
@@ -2547,6 +2623,42 @@
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73AAS",
+   "ids": [
+    "ZkyMmBwZ1A73AAS"
+   ],
+   "titre": "SO WEWE ET KORA KOUMA",
+   "artistes": [],
+   "date": "2027-05-22",
+   "heure": "20:08",
+   "salle": "LA BAIE DES SINGES",
+   "salle_id": "rZ7SnyZaeL7",
+   "ville": "Cournon D'auvergne",
+   "lat": 45.739653,
+   "lon": 3.195447,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/so-wewe-et-kora-kouma-billet/idmanif/682323/idseance/4485173",
+   "styles": [
+    "Jazz"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-14T17:53:13Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7oxCF",
@@ -2586,6 +2698,82 @@
     "Jazz et blues"
    ],
    "premier_scan": "2026-11-20T16:58:47Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A737Jf",
+   "ids": [
+    "ZkyMmBwZ1A737Jf"
+   ],
+   "titre": "ZED YUN PAVAROTTI - ZELIE",
+   "artistes": [
+    "Zed Yun Pavarotti"
+   ],
+   "date": "2027-05-28",
+   "heure": "19:00",
+   "salle": "LA HALLE - CITE DU DESIGN",
+   "salle_id": "rZ7SnyZadQW",
+   "ville": "St Etienne",
+   "lat": 45.449248,
+   "lon": 4.38509,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/zed-yun-pavarotti-zelie-billet/idmanif/682261/idseance/4484994",
+   "styles": [
+    "Chanson Francaise",
+    "Hip-Hop/Rap",
+    "French Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-14T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73AF3",
+   "ids": [
+    "ZkyMmBwZ1A73AF3"
+   ],
+   "titre": "LA NUIT DU BLUES",
+   "artistes": [],
+   "date": "2027-06-11",
+   "heure": "20:08",
+   "salle": "LA BAIE DES SINGES",
+   "salle_id": "rZ7SnyZaeL7",
+   "ville": "Cournon D'auvergne",
+   "lat": 45.739653,
+   "lon": 3.195447,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/la-nuit-du-blues-billet/idmanif/682344/idseance/4485212",
+   "styles": [
+    "Jazz"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-14T17:52:46Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
    "signale": true
   },
   {
@@ -4029,6 +4217,125 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-12-01T19:15:37Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73A03",
+   "ids": [
+    "ZkyMmBwZ1A73A03"
+   ],
+   "titre": "BAMBY",
+   "artistes": [
+    "Bamby"
+   ],
+   "date": "2027-12-03",
+   "heure": "20:00",
+   "salle": "LE TRANSBORDEUR",
+   "salle_id": "rZ6SnyZ6A6",
+   "ville": "Villeurbanne",
+   "lat": 45.778753,
+   "lon": 4.859536,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/bamby-billet/idmanif/682480/idseance/4485912",
+   "styles": [
+    "Hip-Hop/Rap",
+    "Dance/Electronic"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-14T13:53:09Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73kaK",
+   "ids": [
+    "ZkyMmBwZ1A73kaK"
+   ],
+   "titre": "RONISIA",
+   "artistes": [
+    "Ronisia"
+   ],
+   "date": "2027-12-09",
+   "heure": "20:00",
+   "salle": "LE TRANSBORDEUR",
+   "salle_id": "rZ6SnyZ6A6",
+   "ville": "Villeurbanne",
+   "lat": 45.778753,
+   "lon": 4.859536,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/ronisia-billet/idmanif/682582/idseance/4486253",
+   "styles": [
+    "R&B",
+    "World",
+    "Cape Verde"
+   ],
+   "statut": "offsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-16T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "R&B, soul et funk"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73kv_",
+   "ids": [
+    "ZkyMmBwZ1A73kv_"
+   ],
+   "titre": "RONISIA",
+   "artistes": [
+    "Ronisia"
+   ],
+   "date": "2027-12-16",
+   "heure": "20:00",
+   "salle": "LA COOPERATIVE DE MAI",
+   "salle_id": "rZFSnyZed7e",
+   "ville": "Clermont Ferrand",
+   "lat": 45.788558,
+   "lon": 3.100011,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/ronisia-billet/idmanif/682501/idseance/4486059",
+   "styles": [
+    "R&B",
+    "World",
+    "Cape Verde"
+   ],
+   "statut": "offsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-16T09:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "R&B, soul et funk"
+   ],
+   "premier_scan": "2026-12-14T19:15:44Z",
    "signale": true
   },
   {

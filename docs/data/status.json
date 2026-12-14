@@ -1,23 +1,23 @@
 {
- "dernier_scan": "2026-12-14T07:15:38Z",
+ "dernier_scan": "2026-12-14T19:15:44Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 574,
-  "dans_la_zone": 491,
-  "retenus": 112,
-  "sans_style": 45
+  "recus": 588,
+  "dans_la_zone": 504,
+  "retenus": 120,
+  "sans_style": 44
  },
  "styles_vus": [
   [
-   "Pop",
-   148
+   "Chanson Francaise",
+   150
   ],
   [
-   "Chanson Francaise",
-   146
+   "Pop",
+   150
   ],
   [
    "Rock",
@@ -25,7 +25,7 @@
   ],
   [
    "Hip-Hop/Rap",
-   48
+   50
   ],
   [
    "Arts et culture",
@@ -37,7 +37,7 @@
   ],
   [
    "Dance/Electronic",
-   26
+   27
   ],
   [
    "ENM",
@@ -45,14 +45,18 @@
   ],
   [
    "Metal",
-   17
+   18
   ],
   [
    "French Rap",
-   15
+   16
   ],
   [
    "World",
+   16
+  ],
+  [
+   "Jazz",
    13
   ],
   [
@@ -68,12 +72,12 @@
    8
   ],
   [
-   "Jazz",
+   "Children's Music",
    8
   ],
   [
-   "Children's Music",
-   8
+   "Heavy Metal",
+   7
   ],
   [
    "Club Dance",
@@ -88,8 +92,8 @@
    6
   ],
   [
-   "Heavy Metal",
-   6
+   "R&B",
+   5
   ],
   [
    "Religious",
@@ -128,10 +132,6 @@
    3
   ],
   [
-   "R&B",
-   3
-  ],
-  [
    "Singer-Songwriter",
    3
   ],
@@ -164,11 +164,11 @@
    2
   ],
   [
-   "Electronica Mainstream",
+   "Cape Verde",
    2
   ],
   [
-   "rap",
+   "Electronica Mainstream",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "77 concert(s) avec la lecture transverse",
+   "message": "76 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 69,
-     "concerts": 64
+     "concerts": 63
     },
     {
      "terme": "récital",
