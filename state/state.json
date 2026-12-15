@@ -84,7 +84,8 @@
   "ZkyMmBwZ1A78y4z": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
-    "ZkyMmBwZ1A78y4z"
+    "ZkyMmBwZ1A78y4z",
+    "cf-8095039"
    ],
    "date": "2027-02-10",
    "statut": "onsale",
@@ -104,7 +105,8 @@
   "ZkyMmBwZ1A7GgC9": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
-    "ZkyMmBwZ1A7GgC9"
+    "ZkyMmBwZ1A7GgC9",
+    "cf-8095294"
    ],
    "date": "2027-02-18",
    "statut": "onsale",
@@ -146,7 +148,8 @@
   "ZkyMmBwZ1A780GS": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
-    "ZkyMmBwZ1A780GS"
+    "ZkyMmBwZ1A780GS",
+    "cf-8095480"
    ],
    "date": "2027-03-06",
    "statut": "onsale",
@@ -723,32 +726,12 @@
    "ventes": {},
    "rappels": []
   },
-  "ZkyMmBwZ1A7of-9": {
-   "premier_scan": "2026-11-04T16:21:12Z",
-   "ids": [
-    "ZkyMmBwZ1A7of-9"
-   ],
-   "date": "2026-12-12",
-   "statut": "onsale",
-   "ventes": {},
-   "rappels": []
-  },
   "oa-32965756": {
    "premier_scan": "2026-11-05T07:15:36Z",
    "ids": [
     "oa-32965756"
    ],
    "date": "2027-01-31",
-   "statut": "rescheduled",
-   "ventes": {},
-   "rappels": []
-  },
-  "oa-74061821": {
-   "premier_scan": "2026-11-06T07:15:39Z",
-   "ids": [
-    "oa-74061821"
-   ],
-   "date": "2026-12-12",
    "statut": "rescheduled",
    "ventes": {},
    "rappels": []
@@ -1047,17 +1030,6 @@
    "rappels": [],
    "signale": true
   },
-  "oa-20835627": {
-   "premier_scan": "2026-11-25T18:39:30Z",
-   "ids": [
-    "oa-20835627"
-   ],
-   "date": "2026-12-12",
-   "statut": "",
-   "ventes": {},
-   "rappels": [],
-   "signale": true
-  },
   "ZkyMmBwZ1A7oPFd": {
    "premier_scan": "2026-11-25T18:39:30Z",
    "ids": [
@@ -1217,17 +1189,6 @@
    ],
    "date": "2027-11-24",
    "statut": "onsale",
-   "ventes": {},
-   "rappels": [],
-   "signale": true
-  },
-  "oa-2114480": {
-   "premier_scan": "2026-12-07T21:55:03Z",
-   "ids": [
-    "oa-2114480"
-   ],
-   "date": "2026-12-12",
-   "statut": "",
    "ventes": {},
    "rappels": [],
    "signale": true
