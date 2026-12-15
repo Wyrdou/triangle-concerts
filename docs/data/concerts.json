@@ -718,7 +718,7 @@
     {
      "type": "publique",
      "nom": "Vente générale",
-     "debut": "2026-12-11T10:29:10Z"
+     "debut": "2026-12-15T09:04:56Z"
     }
    ],
    "source": {
@@ -2232,6 +2232,42 @@
    "signale": true
   },
   {
+   "id": "ZkyMmBwZ1A73kfg",
+   "ids": [
+    "ZkyMmBwZ1A73kfg"
+   ],
+   "titre": "BÉESAU   INDAWA",
+   "artistes": [],
+   "date": "2027-04-10",
+   "heure": "19:30",
+   "salle": "LE SUCRE",
+   "salle_id": "rZ7SnyZa7qh",
+   "ville": "Lyon",
+   "lat": 45.735987,
+   "lon": 4.815583,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/beesau-indawa-billet/idmanif/682712/idseance/4486535",
+   "styles": [
+    "R&B"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-15T16:47:54Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "R&B, soul et funk"
+   ],
+   "premier_scan": "2026-12-15T19:15:38Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7ox0d",
    "ids": [
     "ZkyMmBwZ1A7ox0d"
@@ -2453,6 +2489,45 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73kua",
+   "ids": [
+    "ZkyMmBwZ1A73kua"
+   ],
+   "titre": "PEET",
+   "artistes": [
+    "Peet"
+   ],
+   "date": "2027-04-28",
+   "heure": "20:00",
+   "salle": "LE TRANSBORDEUR",
+   "salle_id": "rZ6SnyZ6A6",
+   "ville": "Villeurbanne",
+   "lat": 45.778753,
+   "lon": 4.859536,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/peet-billet/idmanif/682617/idseance/4486349",
+   "styles": [
+    "Hip-Hop/Rap",
+    "French Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-15T10:40:52Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-15T19:15:38Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7o9kA",

@@ -1,5 +1,5 @@
 {
- "dernier_scan": "2026-12-15T07:15:39Z",
+ "dernier_scan": "2026-12-15T19:15:38Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
@@ -7,7 +7,7 @@
  "compteurs": {
   "recus": 601,
   "dans_la_zone": 507,
-  "retenus": 120,
+  "retenus": 122,
   "sans_style": 44
  },
  "styles_vus": [
@@ -17,15 +17,15 @@
   ],
   [
    "Pop",
-   150
+   149
   ],
   [
    "Rock",
-   117
+   116
   ],
   [
    "Hip-Hop/Rap",
-   50
+   51
   ],
   [
    "Arts et culture",
@@ -41,7 +41,7 @@
   ],
   [
    "ENM",
-   23
+   21
   ],
   [
    "Metal",
@@ -49,7 +49,7 @@
   ],
   [
    "French Rap",
-   16
+   17
   ],
   [
    "World",
@@ -64,11 +64,11 @@
    10
   ],
   [
-   "French Pop",
-   8
+   "Reggae",
+   9
   ],
   [
-   "Reggae",
+   "French Pop",
    8
   ],
   [
@@ -88,12 +88,12 @@
    7
   ],
   [
-   "Urban",
+   "R&B",
    6
   ],
   [
-   "R&B",
-   5
+   "Urban",
+   6
   ],
   [
    "Religious",
@@ -109,10 +109,6 @@
   ],
   [
    "Comedy",
-   4
-  ],
-  [
-   "chanson",
    4
   ],
   [
@@ -153,6 +149,10 @@
   ],
   [
    "Loire",
+   3
+  ],
+  [
+   "chanson",
    3
   ],
   [
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "76 concert(s) avec la lecture transverse",
+   "message": "74 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 68,
-     "concerts": 63
+     "concerts": 61
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 130,
+     "lus": 135,
      "concerts": 7
     },
     {
