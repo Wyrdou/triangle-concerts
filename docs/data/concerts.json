@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-41993764",
-   "ids": [
-    "oa-41993764"
-   ],
-   "titre": "KICK IN THE JAM | MER. 16.12",
-   "artistes": [],
-   "date": "2026-12-16",
-   "heure": "20:00",
-   "salle": "Kraspek Myzik",
-   "salle_id": "oa-93085059",
-   "ville": "Lyon",
-   "lat": 45.771287,
-   "lon": 4.835777,
-   "url": "https://openagenda.com/shotgun/events/41993764_kick-in-the-jam-or-mer-1612",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-04"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "signale": false
-  },
-  {
    "id": "ZkyMmBwZ1A7FUGt",
    "ids": [
     "ZkyMmBwZ1A7FUGt"

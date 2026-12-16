@@ -1,23 +1,23 @@
 {
- "dernier_scan": "2026-12-16T18:57:13Z",
+ "dernier_scan": "2026-12-16T19:15:43Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 822,
-  "dans_la_zone": 595,
-  "retenus": 180,
-  "sans_style": 98
+  "recus": 818,
+  "dans_la_zone": 593,
+  "retenus": 179,
+  "sans_style": 97
  },
  "styles_vus": [
   [
    "Pop",
-   151
+   150
   ],
   [
    "Chanson Francaise",
-   150
+   149
   ],
   [
    "Rock",
@@ -29,11 +29,11 @@
   ],
   [
    "Arts et culture",
-   43
+   44
   ],
   [
    "Concert",
-   43
+   44
   ],
   [
    "Dance/Electronic",
@@ -96,14 +96,6 @@
    6
   ],
   [
-   "Religious",
-   4
-  ],
-  [
-   "Gospel",
-   4
-  ],
-  [
    "Alternative",
    4
   ],
@@ -114,6 +106,14 @@
   [
    "Arachnée Productions",
    4
+  ],
+  [
+   "Religious",
+   3
+  ],
+  [
+   "Gospel",
+   3
   ],
   [
    "Theatre",
@@ -164,11 +164,11 @@
    3
   ],
   [
-   "International Pop",
+   "Cape Verde",
    2
   ],
   [
-   "Cape Verde",
+   "Electronica Mainstream",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "274 concert(s) avec la lecture transverse",
+   "message": "272 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 261,
-     "concerts": 246
+     "concerts": 245
     },
     {
      "terme": "récital",
@@ -240,8 +240,8 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 376,
-     "concerts": 14
+     "lus": 375,
+     "concerts": 13
     },
     {
      "terme": "musiques actuelles",
