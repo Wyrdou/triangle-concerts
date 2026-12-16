@@ -249,7 +249,8 @@
   "ZkyMmBwZ1A7oA0f": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
-    "ZkyMmBwZ1A7oA0f"
+    "ZkyMmBwZ1A7oA0f",
+    "cf-8096119"
    ],
    "date": "2027-03-24",
    "statut": "onsale",
@@ -311,7 +312,8 @@
   "ZkyMmBwZ1A7Gbuv": {
    "premier_scan": "2026-11-02T15:28:18Z",
    "ids": [
-    "ZkyMmBwZ1A7Gbuv"
+    "ZkyMmBwZ1A7Gbuv",
+    "cf-8096284"
    ],
    "date": "2027-04-02",
    "statut": "onsale",
@@ -477,7 +479,8 @@
   "ZkyMmBwZ1A78MZd": {
    "premier_scan": "2026-11-02T15:45:39Z",
    "ids": [
-    "ZkyMmBwZ1A78MZd"
+    "ZkyMmBwZ1A78MZd",
+    "cf-8095945"
    ],
    "date": "2027-03-16",
    "statut": "onsale",
@@ -521,16 +524,6 @@
    ],
    "date": "2027-06-20",
    "statut": "onsale",
-   "ventes": {},
-   "rappels": []
-  },
-  "oa-64424655": {
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "ids": [
-    "oa-64424655"
-   ],
-   "date": "2026-12-13",
-   "statut": "",
    "ventes": {},
    "rappels": []
   },
@@ -787,17 +780,6 @@
    ],
    "date": "2027-09-11",
    "statut": "onsale",
-   "ventes": {},
-   "rappels": [],
-   "signale": true
-  },
-  "oa-64038": {
-   "premier_scan": "2026-11-18T07:15:37Z",
-   "ids": [
-    "oa-64038"
-   ],
-   "date": "2026-12-13",
-   "statut": "rescheduled",
    "ventes": {},
    "rappels": [],
    "signale": true
@@ -1127,17 +1109,6 @@
    "rappels": [],
    "signale": true
   },
-  "oa-51041449": {
-   "premier_scan": "2026-11-30T19:15:38Z",
-   "ids": [
-    "oa-51041449"
-   ],
-   "date": "2026-12-13",
-   "statut": "",
-   "ventes": {},
-   "rappels": [],
-   "signale": true
-  },
   "ZkyMmBwZ1A7oJuE": {
    "premier_scan": "2026-12-01T19:15:37Z",
    "ids": [
@@ -1402,6 +1373,18 @@
    ],
    "date": "2027-04-28",
    "statut": "onsale",
+   "ventes": {},
+   "rappels": [],
+   "signale": true
+  },
+  "cf-8096384": {
+   "premier_scan": "2026-12-16T03:45:15Z",
+   "ids": [
+    "cf-8096384",
+    "cf-8096403"
+   ],
+   "date": "2027-04-18",
+   "statut": "",
    "ventes": {},
    "rappels": [],
    "signale": true

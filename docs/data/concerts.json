@@ -1347,7 +1347,8 @@
   {
    "id": "ZkyMmBwZ1A78MZd",
    "ids": [
-    "ZkyMmBwZ1A78MZd"
+    "ZkyMmBwZ1A78MZd",
+    "cf-8095945"
    ],
    "titre": "RAUL MIDON",
    "artistes": [
@@ -1705,7 +1706,8 @@
   {
    "id": "ZkyMmBwZ1A7oA0f",
    "ids": [
-    "ZkyMmBwZ1A7oA0f"
+    "ZkyMmBwZ1A7oA0f",
+    "cf-8096119"
    ],
    "titre": "HIPPOCAMPE FOU",
    "artistes": [
@@ -1940,7 +1942,8 @@
   {
    "id": "ZkyMmBwZ1A7Gbuv",
    "ids": [
-    "ZkyMmBwZ1A7Gbuv"
+    "ZkyMmBwZ1A7Gbuv",
+    "cf-8096284"
    ],
    "titre": "ASSASSIN",
    "artistes": [
@@ -2339,6 +2342,42 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-11-26T18:26:29Z",
+   "signale": true
+  },
+  {
+   "id": "cf-8096384",
+   "ids": [
+    "cf-8096384",
+    "cf-8096403"
+   ],
+   "titre": "RnBoi | La Coopérative de Mai",
+   "artistes": [],
+   "date": "2027-04-18",
+   "heure": "",
+   "salle": "La Coopérative de Mai - Grande Salle",
+   "salle_id": "",
+   "ville": "Clermont-Ferrand",
+   "lat": 45.778175,
+   "lon": 3.107988,
+   "url": "",
+   "styles": [
+    "Arts et culture",
+    "Concert"
+   ],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "clermont",
+    "nom": "Clermont Auvergne Métropole, Clermont Auvergne Volcans, Département du Puy-de-Dôme",
+    "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
+    "maj": "2026-12-16"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-16T03:45:15Z",
    "signale": true
   },
   {
