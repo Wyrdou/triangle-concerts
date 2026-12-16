@@ -107,7 +107,8 @@
   {
    "id": "oa-10802483",
    "ids": [
-    "oa-10802483"
+    "oa-10802483",
+    "oa-98921889"
    ],
    "titre": "DJ PONE — 30 ANS DE PLATINES",
    "artistes": [],
@@ -138,6 +139,38 @@
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
+  },
+  {
+   "id": "oa-79961565",
+   "ids": [
+    "oa-79961565"
+   ],
+   "titre": "Kumbia Boruka",
+   "artistes": [],
+   "date": "2026-12-18",
+   "heure": "20:00",
+   "salle": "Le Marché Gare",
+   "salle_id": "oa-11250555",
+   "ville": "LYON",
+   "lat": 45.74146,
+   "lon": 4.822489,
+   "url": "https://www.fnacspectacles.com/artist/kumbia-boruka/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "oa-1306880",
@@ -301,6 +334,233 @@
    "signale": false
   },
   {
+   "id": "oa-3000187",
+   "ids": [
+    "oa-3000187"
+   ],
+   "titre": "Ali Amran en concert à Lyon",
+   "artistes": [],
+   "date": "2026-12-27",
+   "heure": "18:00",
+   "salle": "Bourse du Travail Lyon",
+   "salle_id": "oa-9213199",
+   "ville": "LYON",
+   "lat": 45.759417,
+   "lon": 4.848148,
+   "url": "https://www.fnacspectacles.com/artist/ali-amran/ali-amran-en-concert-a-lyon-4211529/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-83384191",
+   "ids": [
+    "oa-83384191"
+   ],
+   "titre": "Le Concert de Noël - Le Triomphe, Saint-Etienne",
+   "artistes": [],
+   "date": "2026-12-28",
+   "heure": "11:00",
+   "salle": "Le Triomphe",
+   "salle_id": "oa-54936456",
+   "ville": "SAINT-ETIENNE",
+   "lat": 45.436632,
+   "lon": 4.390603,
+   "url": "https://www.fnacspectacles.com/artist/le-concert-de-noel/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-79197917",
+   "ids": [
+    "oa-79197917"
+   ],
+   "titre": "Duo en Solo - Concert à 2.... Mais Tout Seul !",
+   "artistes": [],
+   "date": "2026-12-31",
+   "heure": "18:30",
+   "salle": "Château du Rozier",
+   "salle_id": "oa-30031574",
+   "ville": "FEURS",
+   "lat": 45.746044,
+   "lon": 4.226456,
+   "url": "https://www.fnacspectacles.com/artist/duo-en-solo/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-22218538",
+   "ids": [
+    "oa-22218538",
+    "oa-64615045"
+   ],
+   "titre": "IL ÉTAIT UNE FOIS... ENNIO MORRICONE ET NINO ROTA",
+   "artistes": [],
+   "date": "2027-01-06",
+   "heure": "20:00",
+   "salle": "Le Scarabée",
+   "salle_id": "oa-91642151",
+   "ville": "Riorges",
+   "lat": 46.031212,
+   "lon": 4.040442,
+   "url": "https://www.seetickets.com/fr/d/event/il-etait-une-fois-ennio-morricone-et-nino-rota/le-scarabee/11709637",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-32112025",
+   "ids": [
+    "oa-32112025",
+    "oa-62815199"
+   ],
+   "titre": "IL ÉTAIT UNE FOIS... ENNIO MORRICONE ET NINO ROTA",
+   "artistes": [],
+   "date": "2027-01-08",
+   "heure": "20:00",
+   "salle": "ZENITH DE SAINT ETIENNE",
+   "salle_id": "oa-33035548",
+   "ville": "ST ETIENNE",
+   "lat": 45.454222,
+   "lon": 4.396826,
+   "url": "https://www.seetickets.com/fr/d/event/il-etait-une-fois-ennio-morricone-et-nino-rota/zenith-de-saint-etienne/11726581",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-9729412",
+   "ids": [
+    "oa-9729412"
+   ],
+   "titre": "Le Roi des Ours - Ensemble Tactus",
+   "artistes": [],
+   "date": "2027-01-10",
+   "heure": "17:00",
+   "salle": "Le Polaris",
+   "salle_id": "oa-72945441",
+   "ville": "CORBAS",
+   "lat": 45.668965,
+   "lon": 4.897123,
+   "url": "https://www.fnacspectacles.com/artist/le-roi-des-ours/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-17256794",
+   "ids": [
+    "oa-17256794",
+    "oa-21023343"
+   ],
+   "titre": "IL ETAIT UNE FOIS...",
+   "artistes": [],
+   "date": "2027-01-13",
+   "heure": "20:00",
+   "salle": "AMPHITHEATRE CITE INTERNATIONALE",
+   "salle_id": "oa-98880959",
+   "ville": "LYON",
+   "lat": 45.785019,
+   "lon": 4.858091,
+   "url": "https://www.seetickets.com/fr/d/event/il-etait-une-fois/amphitheatre-cite-internationale/11449893",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "oa-88627739",
    "ids": [
     "oa-88627739"
@@ -439,7 +699,9 @@
   {
    "id": "oa-72456004",
    "ids": [
-    "oa-72456004"
+    "oa-31407687",
+    "oa-72456004",
+    "oa-94601882"
    ],
    "titre": "POÉSIE ZÉRO + VULVES ASSASSINES + CITRON SUCRÉ",
    "artistes": [],
@@ -471,6 +733,38 @@
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
+  },
+  {
+   "id": "oa-9877659",
+   "ids": [
+    "oa-9877659"
+   ],
+   "titre": "ROCK SAÔNE FEST - WARM UP",
+   "artistes": [],
+   "date": "2027-01-23",
+   "heure": "20:30",
+   "salle": "Toï Toï Le Zinc",
+   "salle_id": "oa-97116157",
+   "ville": "Villeurbanne",
+   "lat": 45.779709,
+   "lon": 4.877152,
+   "url": "https://openagenda.com/villeurbanne2022/events/9877659_rock-saone-fest-warm-up",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Villeurbanne - Agenda culturel",
+    "url": "https://viva.villeurbanne.fr/Agenda/list",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-15"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A78Iux",
@@ -583,6 +877,103 @@
    "signale": false
   },
   {
+   "id": "oa-68450859",
+   "ids": [
+    "oa-68450859"
+   ],
+   "titre": "Flora Hibberd",
+   "artistes": [],
+   "date": "2027-02-06",
+   "heure": "20:00",
+   "salle": "Le Marché Gare",
+   "salle_id": "oa-11250555",
+   "ville": "LYON",
+   "lat": 45.74146,
+   "lon": 4.822489,
+   "url": "https://www.fnacspectacles.com/artist/flora-hibberd/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-35472975",
+   "ids": [
+    "oa-35472975",
+    "oa-95272637"
+   ],
+   "titre": "The Music of SQUARE ENIX",
+   "artistes": [],
+   "date": "2027-02-07",
+   "heure": "18:00",
+   "salle": "Halle Tony Garnier",
+   "salle_id": "oa-355843",
+   "ville": "LYON",
+   "lat": 45.730425,
+   "lon": 4.839938,
+   "url": "https://www.seetickets.com/fr/d/event/the-music-of-square-enix/halle-tony-garnier/11580199",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-31936672",
+   "ids": [
+    "oa-31936672"
+   ],
+   "titre": "Concert à la Bougie - De Bach à Coldplay",
+   "artistes": [],
+   "date": "2027-02-09",
+   "heure": "20:30",
+   "salle": "THEATRE A L'OUEST - LYON",
+   "salle_id": "oa-77848100",
+   "ville": "DECINES CHARPIEU",
+   "lat": 45.76826,
+   "lon": 4.979795,
+   "url": "https://www.fnacspectacles.com/artist/concert-a-la-bougie-de-bach-a-coldplay/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A78ZJF",
    "ids": [
     "ZkyMmBwZ1A78ZJF"
@@ -619,6 +1010,70 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "oa-63982012",
+   "ids": [
+    "oa-63982012"
+   ],
+   "titre": "Clair Obscur: Expedition 33 – A Painted Symphony",
+   "artistes": [],
+   "date": "2027-02-10",
+   "heure": "20:30",
+   "salle": "Zénith d'Auvergne - Clermont-Ferrand",
+   "salle_id": "oa-8196622",
+   "ville": "COURNON-D'AUVERGNE",
+   "lat": 45.740343,
+   "lon": 3.15366,
+   "url": "https://www.fnacspectacles.com/artist/clairobscurexpedition33apaintedsymphony/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-92891401",
+   "ids": [
+    "oa-92891401"
+   ],
+   "titre": "Mister Mat - Le Café et des Mélodies",
+   "artistes": [],
+   "date": "2027-02-10",
+   "heure": "20:30",
+   "salle": "THEATRE A L'OUEST - LYON",
+   "salle_id": "oa-77848100",
+   "ville": "DECINES CHARPIEU",
+   "lat": 45.76826,
+   "lon": 4.979795,
+   "url": "https://www.fnacspectacles.com/artist/mister-matt/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A78y4z",
@@ -659,6 +1114,38 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "oa-47385561",
+   "ids": [
+    "oa-47385561"
+   ],
+   "titre": "Chloé - Shape of the Unknown live",
+   "artistes": [],
+   "date": "2027-02-11",
+   "heure": "20:00",
+   "salle": "La Coopérative de Mai",
+   "salle_id": "oa-17127181",
+   "ville": "CLERMONT-FERRAND",
+   "lat": 45.788672,
+   "lon": 3.099769,
+   "url": "https://www.fnacspectacles.com/artist/chloe/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "oa-98869413",
@@ -846,7 +1333,9 @@
    "id": "ZkyMmBwZ1A788fs",
    "ids": [
     "ZkyMmBwZ1A788fs",
-    "oa-45822973"
+    "oa-45822973",
+    "oa-51666122",
+    "oa-60598948"
    ],
    "titre": "AUPINARD",
    "artistes": [
@@ -920,6 +1409,39 @@
    "signale": false
   },
   {
+   "id": "oa-69381604",
+   "ids": [
+    "oa-69381604",
+    "oa-74601122"
+   ],
+   "titre": "Tribute to Naâman",
+   "artistes": [],
+   "date": "2027-02-24",
+   "heure": "20:00",
+   "salle": "La Rayonne",
+   "salle_id": "oa-9363244",
+   "ville": "VILLEURBANNE",
+   "lat": 45.75668,
+   "lon": 4.91682,
+   "url": "https://www.fnacspectacles.com/artist/naaman/tribute-to-naaman-4255561/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7okZk",
    "ids": [
     "ZkyMmBwZ1A7okZk"
@@ -962,7 +1484,8 @@
    "id": "ZkyMmBwZ1A7ZgOP",
    "ids": [
     "ZkyMmBwZ1A7ZgOP",
-    "oa-68515386"
+    "oa-68515386",
+    "oa-72041397"
    ],
    "titre": "HATIK",
    "artistes": [
@@ -999,9 +1522,43 @@
    "signale": false
   },
   {
+   "id": "oa-52347496",
+   "ids": [
+    "oa-52347496"
+   ],
+   "titre": "KYO",
+   "artistes": [],
+   "date": "2027-02-28",
+   "heure": "20:00",
+   "salle": "LDLC ARENA",
+   "salle_id": "oa-89189287",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/kyo/ldlc-arena/11456511",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7o-A-",
    "ids": [
-    "ZkyMmBwZ1A7o-A-"
+    "ZkyMmBwZ1A7o-A-",
+    "oa-47108268",
+    "oa-73211121"
    ],
    "titre": "MAKALA",
    "artistes": [
@@ -1076,6 +1633,102 @@
    ],
    "premier_scan": "2026-11-02T15:45:39Z",
    "signale": false
+  },
+  {
+   "id": "oa-73349192",
+   "ids": [
+    "oa-73349192"
+   ],
+   "titre": "Buridane",
+   "artistes": [],
+   "date": "2027-03-05",
+   "heure": "18:00",
+   "salle": "A Thou Bout d'Chant",
+   "salle_id": "oa-45586617",
+   "ville": "LYON",
+   "lat": 45.769855,
+   "lon": 4.836589,
+   "url": "https://www.fnacspectacles.com/artist/buridane/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-62073247",
+   "ids": [
+    "oa-62073247"
+   ],
+   "titre": "FLORA FISHBACH",
+   "artistes": [],
+   "date": "2027-03-05",
+   "heure": "20:00",
+   "salle": "LA RAYONNE",
+   "salle_id": "oa-65324896",
+   "ville": "VILLEURBANNE",
+   "lat": 45.756661,
+   "lon": 4.914617,
+   "url": "https://www.seetickets.com/fr/d/event/flora-fishbach/la-rayonne/11989137",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-82752734",
+   "ids": [
+    "oa-82752734"
+   ],
+   "titre": "Numah",
+   "artistes": [],
+   "date": "2027-03-06",
+   "heure": "20:30",
+   "salle": "A Thou Bout d'Chant",
+   "salle_id": "oa-45586617",
+   "ville": "LYON",
+   "lat": 45.769855,
+   "lon": 4.836589,
+   "url": "https://www.fnacspectacles.com/artist/numah/numah-4301133/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A780GS",
@@ -1153,6 +1806,39 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "oa-33224663",
+   "ids": [
+    "oa-33224663",
+    "oa-56557536"
+   ],
+   "titre": "CLAIR OBSCUR: EXPEDITION 33",
+   "artistes": [],
+   "date": "2027-03-07",
+   "heure": "20:00",
+   "salle": "LDLC ARENA",
+   "salle_id": "oa-89189287",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/clair-obscur-expedition-33/ldlc-arena/11967069",
+   "styles": [],
+   "statut": "complet",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-03"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7ugfg",
@@ -1268,7 +1954,9 @@
   {
    "id": "ZkyMmBwZ1A7ugoZ",
    "ids": [
-    "ZkyMmBwZ1A7ugoZ"
+    "ZkyMmBwZ1A7ugoZ",
+    "oa-64941991",
+    "oa-91421421"
    ],
    "titre": "BETH HART",
    "artistes": [
@@ -1560,6 +2248,40 @@
    "signale": false
   },
   {
+   "id": "oa-34324585",
+   "ids": [
+    "cf-8095976",
+    "oa-34324585",
+    "oa-44593040"
+   ],
+   "titre": "LA RUE KETANOU",
+   "artistes": [],
+   "date": "2027-03-19",
+   "heure": "20:00",
+   "salle": "LA COOPERATIVE DE MAI - GRANDE COOPE",
+   "salle_id": "oa-25726641",
+   "ville": "Clermont-Ferrand",
+   "lat": 45.788451,
+   "lon": 3.099832,
+   "url": "https://www.seetickets.com/fr/d/event/la-rue-ketanou/la-cooperative-de-mai-grande-coope/11795795",
+   "styles": [],
+   "statut": "complet",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A73A7K",
    "ids": [
     "ZkyMmBwZ1A73A7K"
@@ -1628,6 +2350,38 @@
    "signale": false
   },
   {
+   "id": "oa-22308272",
+   "ids": [
+    "oa-22308272"
+   ],
+   "titre": "LA NOCE D'ALFONSE",
+   "artistes": [],
+   "date": "2027-03-20",
+   "heure": "20:00",
+   "salle": "RADIANT-BELLEVUE",
+   "salle_id": "oa-40441473",
+   "ville": "CALUIRE ET CUIRE",
+   "lat": 45.797416,
+   "lon": 4.843805,
+   "url": "https://www.seetickets.com/fr/d/event/la-noce-d-alfonse/radiant-bellevue/11859567",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7C7b9",
    "ids": [
     "ZkyMmBwZ1A7C7b9"
@@ -1664,6 +2418,70 @@
    ],
    "premier_scan": "2026-11-02T15:45:39Z",
    "signale": false
+  },
+  {
+   "id": "oa-70309798",
+   "ids": [
+    "oa-70309798"
+   ],
+   "titre": "Pat Kalla & Le Super Mojo",
+   "artistes": [],
+   "date": "2027-03-20",
+   "heure": "17:00",
+   "salle": "La Rayonne",
+   "salle_id": "oa-9363244",
+   "ville": "VILLEURBANNE",
+   "lat": 45.75668,
+   "lon": 4.91682,
+   "url": "https://www.fnacspectacles.com/artist/pat-kalla-le-super-mojo/pat-kalla-le-super-mojo-4290594/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-6593337",
+   "ids": [
+    "oa-6593337"
+   ],
+   "titre": "Symphonie Andalouse Lyon",
+   "artistes": [],
+   "date": "2027-03-20",
+   "heure": "20:30",
+   "salle": "Abbaye d'Ainay",
+   "salle_id": "oa-19169588",
+   "ville": "LYON",
+   "lat": 45.753965,
+   "lon": 4.82646,
+   "url": "https://www.fnacspectacles.com/artist/symphonie-andalouse-lyon/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7u0-A",
@@ -1783,6 +2601,38 @@
    "signale": false
   },
   {
+   "id": "oa-20726707",
+   "ids": [
+    "oa-20726707"
+   ],
+   "titre": "KALANDRA + FINNEGAN TUI",
+   "artistes": [],
+   "date": "2027-03-25",
+   "heure": "19:00",
+   "salle": "LA RAYONNE",
+   "salle_id": "oa-65324896",
+   "ville": "VILLEURBANNE",
+   "lat": 45.756661,
+   "lon": 4.914617,
+   "url": "https://www.seetickets.com/fr/d/event/kalandra-finnegan-tui/la-rayonne/11965381",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7Gb-P",
    "ids": [
     "ZkyMmBwZ1A7Gb-P"
@@ -1859,6 +2709,38 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "oa-77176457",
+   "ids": [
+    "oa-77176457"
+   ],
+   "titre": "FELDUP",
+   "artistes": [],
+   "date": "2027-03-27",
+   "heure": "19:30",
+   "salle": "LA RAYONNE",
+   "salle_id": "oa-65324896",
+   "ville": "VILLEURBANNE",
+   "lat": 45.756661,
+   "lon": 4.914617,
+   "url": "https://www.seetickets.com/fr/d/event/feldup/la-rayonne/11807455",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A78Y_z",
@@ -1940,6 +2822,38 @@
    "signale": false
   },
   {
+   "id": "oa-67891909",
+   "ids": [
+    "oa-67891909"
+   ],
+   "titre": "Séverin en Concert",
+   "artistes": [],
+   "date": "2027-04-01",
+   "heure": "20:30",
+   "salle": "A Thou Bout d'Chant",
+   "salle_id": "oa-45586617",
+   "ville": "LYON",
+   "lat": 45.769855,
+   "lon": 4.836589,
+   "url": "https://www.fnacspectacles.com/artist/severin/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7Gbuv",
    "ids": [
     "ZkyMmBwZ1A7Gbuv",
@@ -1978,6 +2892,70 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "oa-76258695",
+   "ids": [
+    "oa-76258695"
+   ],
+   "titre": "Jazz Against the Machine - Henri Texier - Daniel Zimmermann",
+   "artistes": [],
+   "date": "2027-04-02",
+   "heure": "20:00",
+   "salle": "Opéra de Saint-Étienne",
+   "salle_id": "oa-25744025",
+   "ville": "SAINT-ÉTIENNE",
+   "lat": 45.453753,
+   "lon": 4.402349,
+   "url": "https://www.fnacspectacles.com/artist/jazz-against-the-machine/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-66171408",
+   "ids": [
+    "oa-66171408"
+   ],
+   "titre": "L2B",
+   "artistes": [],
+   "date": "2027-04-02",
+   "heure": "20:00",
+   "salle": "LDLC ARENA",
+   "salle_id": "oa-89189287",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/l2b/ldlc-arena/11459491",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "oa-72318641",
@@ -2160,9 +3138,139 @@
    "signale": true
   },
   {
+   "id": "oa-81591767",
+   "ids": [
+    "oa-81591767"
+   ],
+   "titre": "KNIVES + FRAGILE : En concert au Club Transbo",
+   "artistes": [],
+   "date": "2027-04-06",
+   "heure": "19:00",
+   "salle": "TRANSBORDEUR",
+   "salle_id": "oa-71842799",
+   "ville": "Villeurbanne",
+   "lat": 45.78387,
+   "lon": 4.860077,
+   "url": "https://www.seetickets.com/fr/d/event/knives-fragile-en-concert-au-club-transbo/transbordeur/12011755",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-62664713",
+   "ids": [
+    "oa-62664713"
+   ],
+   "titre": "AGRICULTURE",
+   "artistes": [],
+   "date": "2027-04-07",
+   "heure": "20:00",
+   "salle": "Rock n'Eat",
+   "salle_id": "oa-43719807",
+   "ville": "LYON",
+   "lat": 45.77104,
+   "lon": 4.811761,
+   "url": "https://www.seetickets.com/fr/d/event/agriculture/rock-n-eat/12011181",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-71350077",
+   "ids": [
+    "oa-71350077",
+    "oa-86755674"
+   ],
+   "titre": "MEGADETH",
+   "artistes": [],
+   "date": "2027-04-08",
+   "heure": "19:00",
+   "salle": "Halle Tony Garnier",
+   "salle_id": "oa-355843",
+   "ville": "LYON",
+   "lat": 45.730425,
+   "lon": 4.839938,
+   "url": "https://www.seetickets.com/fr/d/event/megadeth/halle-tony-garnier/11939635",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-19716205",
+   "ids": [
+    "oa-19716205"
+   ],
+   "titre": "COLDPLAYED (SAINT ETIENNE)",
+   "artistes": [],
+   "date": "2027-04-09",
+   "heure": "20:30",
+   "salle": "SAINT ETIENNE - PARC EXPOSITIONS",
+   "salle_id": "oa-56884670",
+   "ville": "SAINT ETIENNE",
+   "lat": 45.450626,
+   "lon": 4.385943,
+   "url": "https://www.seetickets.com/fr/d/event/coldplayed-saint-etienne/saint-etienne-parc-expositions/11764853",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7Cax6",
    "ids": [
-    "ZkyMmBwZ1A7Cax6"
+    "ZkyMmBwZ1A7Cax6",
+    "oa-17705234"
    ],
    "titre": "DEMI PORTION",
    "artistes": [
@@ -2197,6 +3305,70 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "oa-57045488",
+   "ids": [
+    "oa-57045488"
+   ],
+   "titre": "JORDAN RAKEI",
+   "artistes": [],
+   "date": "2027-04-09",
+   "heure": "19:30",
+   "salle": "LA RAYONNE",
+   "salle_id": "oa-65324896",
+   "ville": "VILLEURBANNE",
+   "lat": 45.756661,
+   "lon": 4.914617,
+   "url": "https://www.seetickets.com/fr/d/event/jordan-rakei/la-rayonne/11794151",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-64714450",
+   "ids": [
+    "oa-64714450"
+   ],
+   "titre": "Mr Giscard",
+   "artistes": [],
+   "date": "2027-04-09",
+   "heure": "18:30",
+   "salle": "Le Sucre",
+   "salle_id": "oa-65989841",
+   "ville": "LYON",
+   "lat": 45.737579,
+   "lon": 4.815043,
+   "url": "https://www.fnacspectacles.com/artist/mr-giscard/mr-giscard-4307742/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7oPFd",
@@ -2311,7 +3483,8 @@
   {
    "id": "ZkyMmBwZ1A7oPqd",
    "ids": [
-    "ZkyMmBwZ1A7oPqd"
+    "ZkyMmBwZ1A7oPqd",
+    "oa-22775005"
    ],
    "titre": "NIRO",
    "artistes": [],
@@ -2413,9 +3586,45 @@
    "signale": false
   },
   {
+   "id": "oa-11987240",
+   "ids": [
+    "oa-11987240"
+   ],
+   "titre": "Patrice - The Experience Tour",
+   "artistes": [],
+   "date": "2027-04-21",
+   "heure": "20:00",
+   "salle": "La Rayonne",
+   "salle_id": "oa-9363244",
+   "ville": "VILLEURBANNE",
+   "lat": 45.75668,
+   "lon": 4.91682,
+   "url": "https://www.fnacspectacles.com/artist/patrice/patrice-the-experience-tour-3594869/",
+   "styles": [
+    "Live Nation",
+    "L-R-25-3202/L-R-22-1699"
+   ],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "R&B, soul et funk"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A73eZk",
    "ids": [
-    "ZkyMmBwZ1A73eZk"
+    "ZkyMmBwZ1A73eZk",
+    "oa-19412810"
    ],
    "titre": "LEMOFIL",
    "artistes": [
@@ -2492,7 +3701,8 @@
   {
    "id": "ZkyMmBwZ1A7G_kA",
    "ids": [
-    "ZkyMmBwZ1A7G_kA"
+    "ZkyMmBwZ1A7G_kA",
+    "oa-7108552"
    ],
    "titre": "DELUXE",
    "artistes": [
@@ -2528,6 +3738,75 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73k-v",
+   "ids": [
+    "ZkyMmBwZ1A73k-v",
+    "oa-34414684"
+   ],
+   "titre": "WEB",
+   "artistes": [],
+   "date": "2027-04-24",
+   "heure": "19:30",
+   "salle": "LE SUCRE",
+   "salle_id": "rZ7SnyZa7qh",
+   "ville": "Lyon",
+   "lat": 45.735987,
+   "lon": 4.815583,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/web-billet/idmanif/682852/idseance/4486841",
+   "styles": [
+    "R&B"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-16T11:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "R&B, soul et funk"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-55573921",
+   "ids": [
+    "oa-55573921"
+   ],
+   "titre": "REVOCATION + Defeated Sanity + Gorod + Carnosus",
+   "artistes": [],
+   "date": "2027-04-25",
+   "heure": "19:00",
+   "salle": "LA RAYONNE",
+   "salle_id": "oa-65324896",
+   "ville": "VILLEURBANNE",
+   "lat": 45.756661,
+   "lon": 4.914617,
+   "url": "https://www.seetickets.com/fr/d/event/revocation-defeated-sanity-gorod-carnosus/la-rayonne/12007861",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A73kua",
@@ -2637,6 +3916,38 @@
    "signale": false
   },
   {
+   "id": "oa-45973736",
+   "ids": [
+    "oa-45973736"
+   ],
+   "titre": "ROCKY IN CONCERT",
+   "artistes": [],
+   "date": "2027-05-02",
+   "heure": "18:00",
+   "salle": "Halle Tony Garnier",
+   "salle_id": "oa-355843",
+   "ville": "LYON",
+   "lat": 45.730425,
+   "lon": 4.839938,
+   "url": "https://www.seetickets.com/fr/d/event/rocky-in-concert/halle-tony-garnier/11983681",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
     "ZkyMmBwZ1A7awfU",
@@ -2710,6 +4021,38 @@
    "signale": true
   },
   {
+   "id": "oa-67317258",
+   "ids": [
+    "oa-67317258"
+   ],
+   "titre": "Da Break",
+   "artistes": [],
+   "date": "2027-05-19",
+   "heure": "20:00",
+   "salle": "Le Marché Gare",
+   "salle_id": "oa-11250555",
+   "ville": "LYON",
+   "lat": 45.74146,
+   "lon": 4.822489,
+   "url": "https://www.fnacspectacles.com/artist/da-break/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "oa-42159614",
    "ids": [
     "oa-42159614"
@@ -2740,6 +4083,38 @@
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
+  },
+  {
+   "id": "oa-41092270",
+   "ids": [
+    "oa-41092270"
+   ],
+   "titre": "Louise Combier",
+   "artistes": [],
+   "date": "2027-05-20",
+   "heure": "20:30",
+   "salle": "A Thou Bout d'Chant",
+   "salle_id": "oa-45586617",
+   "ville": "LYON",
+   "lat": 45.769855,
+   "lon": 4.836589,
+   "url": "https://www.fnacspectacles.com/artist/louise-combier/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A73AAS",
@@ -2775,6 +4150,38 @@
     "Jazz et blues"
    ],
    "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
+   "id": "oa-6076947",
+   "ids": [
+    "oa-6076947"
+   ],
+   "titre": "Lambrini Girls - No Refunds Tour 2027",
+   "artistes": [],
+   "date": "2027-05-23",
+   "heure": "20:00",
+   "salle": "Transbordeur",
+   "salle_id": "oa-30075376",
+   "ville": "VILLEURBANNE",
+   "lat": 45.784004,
+   "lon": 4.860884,
+   "url": "https://www.fnacspectacles.com/artist/lambrini-girls/lambrini-girls-no-refunds-tour-2027-4245210/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
    "signale": true
   },
   {
@@ -2858,6 +4265,42 @@
    "signale": true
   },
   {
+   "id": "oa-33998362",
+   "ids": [
+    "oa-33998362",
+    "oa-57024342"
+   ],
+   "titre": "PLK - Tournée",
+   "artistes": [],
+   "date": "2027-05-30",
+   "heure": "19:00",
+   "salle": "LDLC Arena",
+   "salle_id": "oa-26861632",
+   "ville": "DÉCINES-CHARPIEU",
+   "lat": 45.76843,
+   "lon": 4.979889,
+   "url": "https://www.fnacspectacles.com/artist/plk/plk-tournee-4013170/",
+   "styles": [
+    "Arachnée Productions",
+    "L-R-25-003237/003238"
+   ],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-10"
+   },
+   "raisons": [
+    "PLK"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A73AF3",
    "ids": [
     "ZkyMmBwZ1A73AF3"
@@ -2924,6 +4367,38 @@
    ],
    "premier_scan": "2026-11-02T20:46:07Z",
    "signale": false
+  },
+  {
+   "id": "oa-17425093",
+   "ids": [
+    "oa-17425093"
+   ],
+   "titre": "San-Nom",
+   "artistes": [],
+   "date": "2027-06-17",
+   "heure": "20:30",
+   "salle": "A Thou Bout d'Chant",
+   "salle_id": "oa-45586617",
+   "ville": "LYON",
+   "lat": 45.769855,
+   "lon": 4.836589,
+   "url": "https://www.fnacspectacles.com/artist/san-nom/san-nom-4304030/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7o8ZO",
@@ -3620,7 +5095,9 @@
   {
    "id": "ZkyMmBwZ1A7oEG8",
    "ids": [
-    "ZkyMmBwZ1A7oEG8"
+    "ZkyMmBwZ1A7oEG8",
+    "oa-16518796",
+    "oa-98918799"
    ],
    "titre": "SCH",
    "artistes": [
@@ -3656,10 +5133,172 @@
    "signale": true
   },
   {
+   "id": "oa-92145704",
+   "ids": [
+    "oa-92145704"
+   ],
+   "titre": "LOIC NOTTET",
+   "artistes": [],
+   "date": "2027-08-26",
+   "heure": "20:30",
+   "salle": "Parc des oiseaux",
+   "salle_id": "oa-84006903",
+   "ville": "Villars-les-Dombes",
+   "lat": 45.992217,
+   "lon": 5.026755,
+   "url": "https://www.seetickets.com/fr/d/event/loic-nottet/parc-des-oiseaux/12105353",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-09"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-13550610",
+   "ids": [
+    "oa-13550610"
+   ],
+   "titre": "SOFIANE PAMART",
+   "artistes": [],
+   "date": "2027-08-28",
+   "heure": "20:30",
+   "salle": "Parc des oiseaux",
+   "salle_id": "oa-84006903",
+   "ville": "Villars-les-Dombes",
+   "lat": 45.992217,
+   "lon": 5.026755,
+   "url": "https://www.seetickets.com/fr/d/event/sofiane-pamart/parc-des-oiseaux/12010683",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-19576874",
+   "ids": [
+    "oa-19576874"
+   ],
+   "titre": "BERNARD LAVILLIERS",
+   "artistes": [],
+   "date": "2027-09-03",
+   "heure": "20:30",
+   "salle": "Parc des oiseaux",
+   "salle_id": "oa-84006903",
+   "ville": "Villars-les-Dombes",
+   "lat": 45.992217,
+   "lon": 5.026755,
+   "url": "https://www.seetickets.com/fr/d/event/bernard-lavilliers/parc-des-oiseaux/12010733",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-57752768",
+   "ids": [
+    "oa-57752768"
+   ],
+   "titre": "JEAN LOUIS AUBERT",
+   "artistes": [],
+   "date": "2027-09-08",
+   "heure": "20:30",
+   "salle": "Parc des oiseaux",
+   "salle_id": "oa-84006903",
+   "ville": "Villars-les-Dombes",
+   "lat": 45.992217,
+   "lon": 5.026755,
+   "url": "https://www.seetickets.com/fr/d/event/jean-louis-aubert/parc-des-oiseaux/12010861",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-41001284",
+   "ids": [
+    "oa-41001284"
+   ],
+   "titre": "CHRISTOPHE WILLEM | CAMILLE LELLOUCHE",
+   "artistes": [],
+   "date": "2027-09-10",
+   "heure": "20:00",
+   "salle": "Parc des oiseaux",
+   "salle_id": "oa-84006903",
+   "ville": "Villars-les-Dombes",
+   "lat": 45.992217,
+   "lon": 5.026755,
+   "url": "https://www.seetickets.com/fr/d/event/christophe-willem-camille-lellouche/parc-des-oiseaux/12111465",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-12"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7o4Pw",
    "ids": [
     "ZkyMmBwZ1A7o4Pw",
-    "ZkyMmBwZ1A7oOAg"
+    "ZkyMmBwZ1A7oOAg",
+    "oa-31205929",
+    "oa-79905381"
    ],
    "titre": "FESTI APPELOU",
    "artistes": [],
@@ -3693,7 +5332,8 @@
   {
    "id": "ZkyMmBwZ1A7o4JA",
    "ids": [
-    "ZkyMmBwZ1A7o4JA"
+    "ZkyMmBwZ1A7o4JA",
+    "oa-9490297"
    ],
    "titre": "FESTI APPELOU",
    "artistes": [],
@@ -3722,6 +5362,71 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-11-10T19:15:39Z",
+   "signale": true
+  },
+  {
+   "id": "oa-78909825",
+   "ids": [
+    "oa-78909825"
+   ],
+   "titre": "SEBASTIANO",
+   "artistes": [],
+   "date": "2027-09-25",
+   "heure": "19:00",
+   "salle": "FIDUCIAL Astéria",
+   "salle_id": "oa-72578191",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/sebastiano/fiducial-asteria/11793299",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-41938644",
+   "ids": [
+    "oa-41938644",
+    "oa-59440331"
+   ],
+   "titre": "BLACK PANTHER IN CONCERT",
+   "artistes": [],
+   "date": "2027-09-30",
+   "heure": "20:00",
+   "salle": "Halle Tony Garnier",
+   "salle_id": "oa-355843",
+   "ville": "LYON",
+   "lat": 45.730425,
+   "lon": 4.839938,
+   "url": "https://www.seetickets.com/fr/d/event/black-panther-in-concert/halle-tony-garnier/12103875",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-09"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
    "signale": true
   },
   {
@@ -3918,6 +5623,38 @@
    "signale": false
   },
   {
+   "id": "oa-90960987",
+   "ids": [
+    "oa-90960987"
+   ],
+   "titre": "ANGÈLE",
+   "artistes": [],
+   "date": "2027-11-03",
+   "heure": "20:00",
+   "salle": "LDLC ARENA",
+   "salle_id": "oa-89189287",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/angele/ldlc-arena/11967481",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A78x_b",
    "ids": [
     "ZkyMmBwZ1A78x_b"
@@ -4026,6 +5763,38 @@
    ],
    "premier_scan": "2026-11-03T15:04:08Z",
    "signale": false
+  },
+  {
+   "id": "oa-32909528",
+   "ids": [
+    "oa-32909528"
+   ],
+   "titre": "TEXAS",
+   "artistes": [],
+   "date": "2027-11-09",
+   "heure": "20:00",
+   "salle": "LDLC ARENA",
+   "salle_id": "oa-89189287",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/texas/ldlc-arena/11995815",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7uok3",
@@ -4259,7 +6028,8 @@
   {
    "id": "ZkyMmBwZ1A7oOx8",
    "ids": [
-    "ZkyMmBwZ1A7oOx8"
+    "ZkyMmBwZ1A7oOx8",
+    "oa-32181363"
    ],
    "titre": "BOUSS",
    "artistes": [
@@ -4298,7 +6068,8 @@
   {
    "id": "ZkyMmBwZ1A7oJuE",
    "ids": [
-    "ZkyMmBwZ1A7oJuE"
+    "ZkyMmBwZ1A7oJuE",
+    "oa-59966757"
    ],
    "titre": "YANNS",
    "artistes": [
@@ -4378,7 +6149,8 @@
   {
    "id": "ZkyMmBwZ1A73kaK",
    "ids": [
-    "ZkyMmBwZ1A73kaK"
+    "ZkyMmBwZ1A73kaK",
+    "oa-77541828"
    ],
    "titre": "RONISIA",
    "artistes": [
@@ -4397,7 +6169,7 @@
     "World",
     "Cape Verde"
    ],
-   "statut": "offsale",
+   "statut": "onsale",
    "ventes": [
     {
      "type": "publique",
@@ -4437,7 +6209,7 @@
     "World",
     "Cape Verde"
    ],
-   "statut": "offsale",
+   "statut": "onsale",
    "ventes": [
     {
      "type": "publique",
@@ -4453,6 +6225,103 @@
     "R&B, soul et funk"
    ],
    "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
+   "id": "oa-24867943",
+   "ids": [
+    "oa-24867943",
+    "oa-40770095"
+   ],
+   "titre": "Disney en Concert",
+   "artistes": [],
+   "date": "2027-12-18",
+   "heure": "20:00",
+   "salle": "Halle Tony Garnier",
+   "salle_id": "oa-355843",
+   "ville": "LYON",
+   "lat": 45.730425,
+   "lon": 4.839938,
+   "url": "https://www.seetickets.com/fr/d/event/disney-en-concert/halle-tony-garnier/12005457",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-11-27"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-22734021",
+   "ids": [
+    "oa-22734021"
+   ],
+   "titre": "Il Était Une Fois... Ennio Morricone & Nino Rota",
+   "artistes": [],
+   "date": "2028-01-13",
+   "heure": "20:00",
+   "salle": "Zénith d'Auvergne - Clermont-Ferrand",
+   "salle_id": "oa-8196622",
+   "ville": "COURNON-D'AUVERGNE",
+   "lat": 45.740343,
+   "lon": 3.15366,
+   "url": "https://www.fnacspectacles.com/artist/ennio-morricone/il-etait-une-fois-ennio-morricone-nino-rota-3819066/",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Fnac Spectacles",
+    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-11"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-13222029",
+   "ids": [
+    "oa-13222029"
+   ],
+   "titre": "JIMMY SAX",
+   "artistes": [],
+   "date": "2028-01-14",
+   "heure": "20:00",
+   "salle": "FIDUCIAL Astéria",
+   "salle_id": "oa-72578191",
+   "ville": "LYON-Décines",
+   "lat": 45.767909,
+   "lon": 4.981689,
+   "url": "https://www.seetickets.com/fr/d/event/jimmy-sax/fiducial-asteria/11765045",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-15"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-16T18:57:13Z",
    "signale": true
   },
   {

@@ -1,27 +1,27 @@
 {
- "dernier_scan": "2026-12-16T07:15:40Z",
+ "dernier_scan": "2026-12-16T18:57:13Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 619,
-  "dans_la_zone": 513,
-  "retenus": 123,
-  "sans_style": 44
+  "recus": 822,
+  "dans_la_zone": 595,
+  "retenus": 180,
+  "sans_style": 98
  },
  "styles_vus": [
+  [
+   "Pop",
+   151
+  ],
   [
    "Chanson Francaise",
    150
   ],
   [
-   "Pop",
-   149
-  ],
-  [
    "Rock",
-   116
+   118
   ],
   [
    "Hip-Hop/Rap",
@@ -29,11 +29,11 @@
   ],
   [
    "Arts et culture",
-   44
+   43
   ],
   [
    "Concert",
-   44
+   43
   ],
   [
    "Dance/Electronic",
@@ -45,7 +45,7 @@
   ],
   [
    "Metal",
-   18
+   19
   ],
   [
    "French Rap",
@@ -68,6 +68,10 @@
    9
   ],
   [
+   "Heavy Metal",
+   8
+  ],
+  [
    "French Pop",
    8
   ],
@@ -76,7 +80,7 @@
    8
   ],
   [
-   "Heavy Metal",
+   "R&B",
    7
   ],
   [
@@ -86,10 +90,6 @@
   [
    "Adult Contemporary",
    7
-  ],
-  [
-   "R&B",
-   6
   ],
   [
    "Urban",
@@ -109,6 +109,10 @@
   ],
   [
    "Comedy",
+   4
+  ],
+  [
+   "Arachnée Productions",
    4
   ],
   [
@@ -166,10 +170,6 @@
   [
    "Cape Verde",
    2
-  ],
-  [
-   "Electronica Mainstream",
-   2
   ]
  ],
  "pages": [
@@ -215,18 +215,18 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "74 concert(s) avec la lecture transverse",
+   "message": "274 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 66,
-     "concerts": 61
+     "lus": 261,
+     "concerts": 246
     },
     {
      "terme": "récital",
-     "lus": 1,
-     "concerts": 1
+     "lus": 4,
+     "concerts": 4
     },
     {
      "terme": "showcase",
@@ -235,17 +235,17 @@
     },
     {
      "terme": "dj set",
-     "lus": 3,
-     "concerts": 2
+     "lus": 10,
+     "concerts": 5
     },
     {
      "terme": "festival de musique",
-     "lus": 135,
-     "concerts": 7
+     "lus": 376,
+     "concerts": 14
     },
     {
      "terme": "musiques actuelles",
-     "lus": 8,
+     "lus": 9,
      "concerts": 0
     },
     {
@@ -255,8 +255,8 @@
     },
     {
      "terme": "PLK",
-     "lus": 0,
-     "concerts": 0
+     "lus": 2,
+     "concerts": 2
     },
     {
      "terme": "Vald",
@@ -275,17 +275,17 @@
     },
     {
      "terme": "Tom Misch",
-     "lus": 2,
+     "lus": 7,
      "concerts": 0
     },
     {
      "terme": "Imagine Dragons",
-     "lus": 1,
+     "lus": 11,
      "concerts": 0
     },
     {
      "terme": "Tori Kelly",
-     "lus": 0,
+     "lus": 2,
      "concerts": 0
     },
     {
@@ -295,7 +295,7 @@
     },
     {
      "terme": "Emma Nissen",
-     "lus": 0,
+     "lus": 6,
      "concerts": 0
     },
     {
