@@ -627,8 +627,7 @@
   {
    "id": "ZkyMmBwZ1A7FPx9",
    "ids": [
-    "ZkyMmBwZ1A7FPx9",
-    "cf-7796516"
+    "ZkyMmBwZ1A7FPx9"
    ],
    "titre": "ZAMDANE",
    "artistes": [
@@ -667,7 +666,6 @@
   {
    "id": "oa-72456004",
    "ids": [
-    "oa-31407687",
     "oa-72456004",
     "oa-94601882"
    ],
@@ -1046,8 +1044,7 @@
   {
    "id": "ZkyMmBwZ1A78y4z",
    "ids": [
-    "ZkyMmBwZ1A78y4z",
-    "cf-8095039"
+    "ZkyMmBwZ1A78y4z"
    ],
    "titre": "ZED YUN PAVAROTTI",
    "artistes": [
@@ -1260,8 +1257,7 @@
   {
    "id": "ZkyMmBwZ1A7GgC9",
    "ids": [
-    "ZkyMmBwZ1A7GgC9",
-    "cf-8095294"
+    "ZkyMmBwZ1A7GgC9"
    ],
    "titre": "JEANJASS",
    "artistes": [
@@ -1379,8 +1375,7 @@
   {
    "id": "oa-69381604",
    "ids": [
-    "oa-69381604",
-    "oa-74601122"
+    "oa-69381604"
    ],
    "titre": "Tribute to Naâman",
    "artistes": [],
@@ -1635,38 +1630,6 @@
    "signale": true
   },
   {
-   "id": "oa-62073247",
-   "ids": [
-    "oa-62073247"
-   ],
-   "titre": "FLORA FISHBACH",
-   "artistes": [],
-   "date": "2027-03-05",
-   "heure": "20:00",
-   "salle": "LA RAYONNE",
-   "salle_id": "oa-65324896",
-   "ville": "VILLEURBANNE",
-   "lat": 45.756661,
-   "lon": 4.914617,
-   "url": "https://www.seetickets.com/fr/d/event/flora-fishbach/la-rayonne/11989137",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Seeticket",
-    "url": "https://www.seetickets.com/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-27"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "oa-82752734",
    "ids": [
     "oa-82752734"
@@ -1701,8 +1664,7 @@
   {
    "id": "ZkyMmBwZ1A780GS",
    "ids": [
-    "ZkyMmBwZ1A780GS",
-    "cf-8095480"
+    "ZkyMmBwZ1A780GS"
    ],
    "titre": "TEDDYBEAR",
    "artistes": [
@@ -2003,8 +1965,7 @@
   {
    "id": "ZkyMmBwZ1A78MZd",
    "ids": [
-    "ZkyMmBwZ1A78MZd",
-    "cf-8095945"
+    "ZkyMmBwZ1A78MZd"
    ],
    "titre": "RAUL MIDON",
    "artistes": [
@@ -2218,7 +2179,6 @@
   {
    "id": "oa-34324585",
    "ids": [
-    "cf-8095976",
     "oa-34324585",
     "oa-44593040"
    ],
@@ -2492,8 +2452,7 @@
   {
    "id": "ZkyMmBwZ1A7oA0f",
    "ids": [
-    "ZkyMmBwZ1A7oA0f",
-    "cf-8096119"
+    "ZkyMmBwZ1A7oA0f"
    ],
    "titre": "HIPPOCAMPE FOU",
    "artistes": [
@@ -2569,38 +2528,6 @@
    "signale": false
   },
   {
-   "id": "oa-20726707",
-   "ids": [
-    "oa-20726707"
-   ],
-   "titre": "KALANDRA + FINNEGAN TUI",
-   "artistes": [],
-   "date": "2027-03-25",
-   "heure": "19:00",
-   "salle": "LA RAYONNE",
-   "salle_id": "oa-65324896",
-   "ville": "VILLEURBANNE",
-   "lat": 45.756661,
-   "lon": 4.914617,
-   "url": "https://www.seetickets.com/fr/d/event/kalandra-finnegan-tui/la-rayonne/11965381",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Seeticket",
-    "url": "https://www.seetickets.com/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-27"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "ZkyMmBwZ1A7Gb-P",
    "ids": [
     "ZkyMmBwZ1A7Gb-P"
@@ -2641,8 +2568,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -2677,38 +2603,6 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
-  },
-  {
-   "id": "oa-77176457",
-   "ids": [
-    "oa-77176457"
-   ],
-   "titre": "FELDUP",
-   "artistes": [],
-   "date": "2027-03-27",
-   "heure": "19:30",
-   "salle": "LA RAYONNE",
-   "salle_id": "oa-65324896",
-   "ville": "VILLEURBANNE",
-   "lat": 45.756661,
-   "lon": 4.914617,
-   "url": "https://www.seetickets.com/fr/d/event/feldup/la-rayonne/11807455",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Seeticket",
-    "url": "https://www.seetickets.com/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-27"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A78Y_z",
@@ -2824,8 +2718,7 @@
   {
    "id": "ZkyMmBwZ1A7Gbuv",
    "ids": [
-    "ZkyMmBwZ1A7Gbuv",
-    "cf-8096284"
+    "ZkyMmBwZ1A7Gbuv"
    ],
    "titre": "ASSASSIN",
    "artistes": [
@@ -3275,38 +3168,6 @@
    "signale": false
   },
   {
-   "id": "oa-57045488",
-   "ids": [
-    "oa-57045488"
-   ],
-   "titre": "JORDAN RAKEI",
-   "artistes": [],
-   "date": "2027-04-09",
-   "heure": "19:30",
-   "salle": "LA RAYONNE",
-   "salle_id": "oa-65324896",
-   "ville": "VILLEURBANNE",
-   "lat": 45.756661,
-   "lon": 4.914617,
-   "url": "https://www.seetickets.com/fr/d/event/jordan-rakei/la-rayonne/11794151",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Seeticket",
-    "url": "https://www.seetickets.com/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-27"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "oa-64714450",
    "ids": [
     "oa-64714450"
@@ -3745,38 +3606,6 @@
    "signale": true
   },
   {
-   "id": "oa-55573921",
-   "ids": [
-    "oa-55573921"
-   ],
-   "titre": "REVOCATION + Defeated Sanity + Gorod + Carnosus",
-   "artistes": [],
-   "date": "2027-04-25",
-   "heure": "19:00",
-   "salle": "LA RAYONNE",
-   "salle_id": "oa-65324896",
-   "ville": "VILLEURBANNE",
-   "lat": 45.756661,
-   "lon": 4.914617,
-   "url": "https://www.seetickets.com/fr/d/event/revocation-defeated-sanity-gorod-carnosus/la-rayonne/12007861",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Seeticket",
-    "url": "https://www.seetickets.com/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-11-27"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "ZkyMmBwZ1A73kua",
    "ids": [
     "ZkyMmBwZ1A73kua"
@@ -3918,8 +3747,7 @@
   {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
-    "ZkyMmBwZ1A7awfU",
-    "cf-7673046"
+    "ZkyMmBwZ1A7awfU"
    ],
    "titre": "HIBA TAWAJI INVITE IBRAHIM MAALOUF",
    "artistes": [],
