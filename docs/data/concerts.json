@@ -1,46 +1,6 @@
 {
  "concerts": [
   {
-   "id": "ZkyMmBwZ1A7FUGt",
-   "ids": [
-    "ZkyMmBwZ1A7FUGt"
-   ],
-   "titre": "FFF",
-   "artistes": [
-    "FFF"
-   ],
-   "date": "2026-12-17",
-   "heure": "20:00",
-   "salle": "LE TRANSBORDEUR",
-   "salle_id": "rZ6SnyZ6A6",
-   "ville": "Villeurbanne",
-   "lat": 45.778753,
-   "lon": 4.859536,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/fff-billet/idmanif/645333/idseance/4236329",
-   "styles": [
-    "Rock",
-    "Pop",
-    "Funk-Rock"
-   ],
-   "statut": "onsale",
-   "ventes": [
-    {
-     "type": "publique",
-     "nom": "Vente générale",
-     "debut": "2025-12-18T11:00:00Z"
-    }
-   ],
-   "source": {
-    "type": "ticketmaster",
-    "nom": "Ticketmaster"
-   },
-   "raisons": [
-    "R&B, soul et funk"
-   ],
-   "premier_scan": "2026-11-02T15:28:18Z",
-   "signale": false
-  },
-  {
    "id": "oa-18528709",
    "ids": [
     "oa-18528709"
