@@ -811,6 +811,38 @@
    "signale": false
   },
   {
+   "id": "oa-51665444",
+   "ids": [
+    "oa-51665444"
+   ],
+   "titre": "La nuit des Conservatoires du Conservatoire de Limonest",
+   "artistes": [],
+   "date": "2027-01-29",
+   "heure": "17:30",
+   "salle": "Agora de Limonest",
+   "salle_id": "oa-20213540",
+   "ville": "Limonest",
+   "lat": 45.834318,
+   "lon": 4.770567,
+   "url": "https://openagenda.com/la-nuit-des-conservatoires/events/51665444_la-nuit-des-conservatoires-du-conservatoire-de-limonest",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "La nuit des conservatoires 2027",
+    "url": "https://www.spedic.fr/196-agenda-syndicat.html",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-17"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-17T15:06:28Z",
+   "signale": true
+  },
+  {
    "id": "oa-32965756",
    "ids": [
     "oa-32965756"
@@ -2448,6 +2480,46 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73kb7",
+   "ids": [
+    "ZkyMmBwZ1A73kb7"
+   ],
+   "titre": "CHANGELINE",
+   "artistes": [
+    "Changeline"
+   ],
+   "date": "2027-03-24",
+   "heure": "20:00",
+   "salle": "LE TRANSBORDEUR",
+   "salle_id": "rZ6SnyZ6A6",
+   "ville": "Villeurbanne",
+   "lat": 45.778753,
+   "lon": 4.859536,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/changeline-billet/idmanif/682728/idseance/4486604",
+   "styles": [
+    "Hip-Hop/Rap",
+    "Alternative",
+    "Adult Alternative Pop/Rock"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-17T10:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-17T15:06:28Z",
+   "signale": true
   },
   {
    "id": "ZkyMmBwZ1A7oA0f",
