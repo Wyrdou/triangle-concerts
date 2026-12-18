@@ -1,106 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-18528709",
-   "ids": [
-    "oa-18528709"
-   ],
-   "titre": "CONCERT de Noel",
-   "artistes": [],
-   "date": "2026-12-18",
-   "heure": "20:00",
-   "salle": "Espace Albert Camus",
-   "salle_id": "oa-50075126",
-   "ville": "Bron",
-   "lat": 45.727398,
-   "lon": 4.919838,
-   "url": "https://openagenda.com/cmf/events/18528709_concert-de-noel-3984332",
-   "styles": [],
-   "statut": "rescheduled",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Confédération Musicale de France",
-    "url": "https://www.cmf-musique.org",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-09-29"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "signale": false
-  },
-  {
-   "id": "oa-10802483",
-   "ids": [
-    "oa-10802483",
-    "oa-98921889"
-   ],
-   "titre": "DJ PONE — 30 ANS DE PLATINES",
-   "artistes": [],
-   "date": "2026-12-18",
-   "heure": "19:00",
-   "salle": "La Rayonne",
-   "salle_id": "oa-5360539",
-   "ville": "Villeurbanne",
-   "lat": 45.756734,
-   "lon": 4.917001,
-   "url": "https://openagenda.com/shotgun/events/10802483_dj-pone-30-ans-de-platines-3391937",
-   "styles": [
-    "hip hop",
-    "electro"
-   ],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Shotgun",
-    "url": "https://shotgun.live/fr",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-10-05"
-   },
-   "raisons": [
-    "Rap et hip-hop"
-   ],
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "signale": false
-  },
-  {
-   "id": "oa-79961565",
-   "ids": [
-    "oa-79961565"
-   ],
-   "titre": "Kumbia Boruka",
-   "artistes": [],
-   "date": "2026-12-18",
-   "heure": "20:00",
-   "salle": "Le Marché Gare",
-   "salle_id": "oa-11250555",
-   "ville": "LYON",
-   "lat": 45.74146,
-   "lon": 4.822489,
-   "url": "https://www.fnacspectacles.com/artist/kumbia-boruka/",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Fnac Spectacles",
-    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-11"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "oa-1306880",
    "ids": [
     "oa-1306880"
@@ -5623,6 +5523,44 @@
    ],
    "premier_scan": "2026-11-02T15:28:18Z",
    "signale": false
+  },
+  {
+   "id": "ZkyMmBwZ1A73k0t",
+   "ids": [
+    "ZkyMmBwZ1A73k0t"
+   ],
+   "titre": "NINHO",
+   "artistes": [
+    "NINHO"
+   ],
+   "date": "2027-11-05",
+   "heure": "20:00",
+   "salle": "ZENITH - SAINT ETIENNE",
+   "salle_id": "rZ7SnyZaei6",
+   "ville": "St Etienne",
+   "lat": 45.454126,
+   "lon": 4.395109,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/ninho-billet/idmanif/682875/idseance/4486929",
+   "styles": [
+    "Hip-Hop/Rap"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Rap et hip-hop"
+   ],
+   "premier_scan": "2026-12-18T19:15:47Z",
+   "signale": true
   },
   {
    "id": "oa-15359745",

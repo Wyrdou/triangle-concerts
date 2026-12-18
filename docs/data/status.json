@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-18T15:01:32Z",
+ "dernier_scan": "2026-12-18T19:15:47Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 733,
-  "dans_la_zone": 547,
-  "retenus": 176,
-  "sans_style": 95
+  "recus": 728,
+  "dans_la_zone": 544,
+  "retenus": 174,
+  "sans_style": 93
  },
  "styles_vus": [
   [
@@ -25,7 +25,7 @@
   ],
   [
    "Hip-Hop/Rap",
-   52
+   53
   ],
   [
    "Dance/Electronic",
@@ -168,7 +168,7 @@
    2
   ],
   [
-   "electro",
+   "baltrad",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "269 concert(s) avec la lecture transverse",
+   "message": "263 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 256,
-     "concerts": 242
+     "concerts": 238
     },
     {
      "terme": "récital",
@@ -236,7 +236,7 @@
     {
      "terme": "dj set",
      "lus": 11,
-     "concerts": 5
+     "concerts": 3
     },
     {
      "terme": "festival de musique",
