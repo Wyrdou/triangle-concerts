@@ -1,19 +1,19 @@
 {
- "dernier_scan": "2026-12-18T07:15:56Z",
+ "dernier_scan": "2026-12-18T15:01:32Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 732,
-  "dans_la_zone": 546,
+  "recus": 733,
+  "dans_la_zone": 547,
   "retenus": 176,
   "sans_style": 95
  },
  "styles_vus": [
   [
    "Chanson Francaise",
-   148
+   149
   ],
   [
    "Pop",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 366,
+     "lus": 365,
      "concerts": 13
     },
     {
