@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-17T23:39:03Z",
+ "dernier_scan": "2026-12-18T07:15:56Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 730,
-  "dans_la_zone": 544,
-  "retenus": 174,
-  "sans_style": 93
+  "recus": 732,
+  "dans_la_zone": 546,
+  "retenus": 176,
+  "sans_style": 95
  },
  "styles_vus": [
   [
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "267 concert(s) avec la lecture transverse",
+   "message": "269 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 254,
-     "concerts": 240
+     "lus": 256,
+     "concerts": 242
     },
     {
      "terme": "récital",
@@ -235,12 +235,12 @@
     },
     {
      "terme": "dj set",
-     "lus": 10,
+     "lus": 11,
      "concerts": 5
     },
     {
      "terme": "festival de musique",
-     "lus": 362,
+     "lus": 366,
      "concerts": 13
     },
     {

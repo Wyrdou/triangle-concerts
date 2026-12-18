@@ -4712,6 +4712,70 @@
    "signale": true
   },
   {
+   "id": "oa-46718156",
+   "ids": [
+    "oa-46718156"
+   ],
+   "titre": "EH CHERRY FESTIVAL - ZAZIE / LOIC NOTTET",
+   "artistes": [],
+   "date": "2027-07-02",
+   "heure": "18:45",
+   "salle": "Amphithéatre de la Cerise",
+   "salle_id": "oa-4200055",
+   "ville": "BESSENAY",
+   "lat": 45.779358,
+   "lon": 4.549847,
+   "url": "https://www.seetickets.com/fr/d/event/eh-cherry-festival-zazie-loic-nottet/amphitheatre-de-la-cerise/12017727",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-18"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-18T07:15:56Z",
+   "signale": true
+  },
+  {
+   "id": "oa-3495682",
+   "ids": [
+    "oa-3495682"
+   ],
+   "titre": "EH CHERRY FESTIVAL - MAGIC SYSTEM / SUPERBUS",
+   "artistes": [],
+   "date": "2027-07-03",
+   "heure": "18:30",
+   "salle": "Amphithéatre de la Cerise",
+   "salle_id": "oa-4200055",
+   "ville": "BESSENAY",
+   "lat": 45.779358,
+   "lon": 4.549847,
+   "url": "https://www.seetickets.com/fr/d/event/eh-cherry-festival-magic-system-superbus/amphitheatre-de-la-cerise/12022061",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Seeticket",
+    "url": "https://www.seetickets.com/fr",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-18"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-18T07:15:56Z",
+   "signale": true
+  },
+  {
    "id": "ZkyMmBwZ1A7o01Z",
    "ids": [
     "ZkyMmBwZ1A7o01Z"
