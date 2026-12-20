@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-89312185",
-   "ids": [
-    "oa-89312185"
-   ],
-   "titre": "Concert de Noël",
-   "artistes": [],
-   "date": "2026-12-20",
-   "heure": "10:30",
-   "salle": "COGNY",
-   "salle_id": "oa-38800512",
-   "ville": "COGNY",
-   "lat": 45.990101,
-   "lon": 4.612245,
-   "url": "https://openagenda.com/cmf/events/89312185_concert-de-noel-4548632",
-   "styles": [],
-   "statut": "rescheduled",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Confédération Musicale de France",
-    "url": "https://www.cmf-musique.org",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-05"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-04T07:15:36Z",
-   "signale": true
-  },
-  {
    "id": "oa-60036825",
    "ids": [
     "oa-60036825"
@@ -422,8 +390,7 @@
   {
    "id": "ZkyMmBwZ1A7FPx9",
    "ids": [
-    "ZkyMmBwZ1A7FPx9",
-    "cf-7796516"
+    "ZkyMmBwZ1A7FPx9"
    ],
    "titre": "ZAMDANE",
    "artistes": [
@@ -872,8 +839,7 @@
   {
    "id": "ZkyMmBwZ1A78y4z",
    "ids": [
-    "ZkyMmBwZ1A78y4z",
-    "cf-8095039"
+    "ZkyMmBwZ1A78y4z"
    ],
    "titre": "ZED YUN PAVAROTTI",
    "artistes": [
@@ -1086,8 +1052,7 @@
   {
    "id": "ZkyMmBwZ1A7GgC9",
    "ids": [
-    "ZkyMmBwZ1A7GgC9",
-    "cf-8095294"
+    "ZkyMmBwZ1A7GgC9"
    ],
    "titre": "JEANJASS",
    "artistes": [
@@ -1494,8 +1459,7 @@
   {
    "id": "ZkyMmBwZ1A780GS",
    "ids": [
-    "ZkyMmBwZ1A780GS",
-    "cf-8095480"
+    "ZkyMmBwZ1A780GS"
    ],
    "titre": "TEDDYBEAR",
    "artistes": [
@@ -1796,8 +1760,7 @@
   {
    "id": "ZkyMmBwZ1A78MZd",
    "ids": [
-    "ZkyMmBwZ1A78MZd",
-    "cf-8095945"
+    "ZkyMmBwZ1A78MZd"
    ],
    "titre": "RAUL MIDON",
    "artistes": [
@@ -2011,7 +1974,6 @@
   {
    "id": "oa-34324585",
    "ids": [
-    "cf-8095976",
     "oa-34324585",
     "oa-44593040"
    ],
@@ -2325,8 +2287,7 @@
   {
    "id": "ZkyMmBwZ1A7oA0f",
    "ids": [
-    "ZkyMmBwZ1A7oA0f",
-    "cf-8096119"
+    "ZkyMmBwZ1A7oA0f"
    ],
    "titre": "HIPPOCAMPE FOU",
    "artistes": [
@@ -2442,8 +2403,7 @@
   {
    "id": "ZkyMmBwZ1A7CaAE",
    "ids": [
-    "ZkyMmBwZ1A7CaAE",
-    "cf-8018131"
+    "ZkyMmBwZ1A7CaAE"
    ],
    "titre": "DANYL",
    "artistes": [
@@ -2593,8 +2553,7 @@
   {
    "id": "ZkyMmBwZ1A7Gbuv",
    "ids": [
-    "ZkyMmBwZ1A7Gbuv",
-    "cf-8096284"
+    "ZkyMmBwZ1A7Gbuv"
    ],
    "titre": "ASSASSIN",
    "artistes": [
@@ -3624,8 +3583,7 @@
   {
    "id": "ZkyMmBwZ1A7awfU",
    "ids": [
-    "ZkyMmBwZ1A7awfU",
-    "cf-7673046"
+    "ZkyMmBwZ1A7awfU"
    ],
    "titre": "HIBA TAWAJI INVITE IBRAHIM MAALOUF",
    "artistes": [],
