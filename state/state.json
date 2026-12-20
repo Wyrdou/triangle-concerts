@@ -524,17 +524,6 @@
    "ventes": {},
    "rappels": []
   },
-  "oa-10802483": {
-   "premier_scan": "2026-11-02T20:46:07Z",
-   "ids": [
-    "oa-10802483",
-    "oa-98921889"
-   ],
-   "date": "2026-12-18",
-   "statut": "",
-   "ventes": {},
-   "rappels": []
-  },
   "oa-65028691": {
    "premier_scan": "2026-11-02T20:46:07Z",
    "ids": [
@@ -604,16 +593,6 @@
    ],
    "date": "2027-06-16",
    "statut": "",
-   "ventes": {},
-   "rappels": []
-  },
-  "oa-18528709": {
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "ids": [
-    "oa-18528709"
-   ],
-   "date": "2026-12-18",
-   "statut": "rescheduled",
    "ventes": {},
    "rappels": []
   },
@@ -1375,17 +1354,6 @@
     "cf-8096403"
    ],
    "date": "2027-04-18",
-   "statut": "",
-   "ventes": {},
-   "rappels": [],
-   "signale": true
-  },
-  "oa-79961565": {
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "ids": [
-    "oa-79961565"
-   ],
-   "date": "2026-12-18",
    "statut": "",
    "ventes": {},
    "rappels": [],
@@ -2200,5 +2168,5 @@
   ]
  },
  "oa_transverse": true,
- "resume_semaine": "2026-S51"
+ "resume_semaine": "2026-S52"
 }
