@@ -228,6 +228,38 @@
    "signale": true
   },
   {
+   "id": "oa-30852013",
+   "ids": [
+    "oa-30852013"
+   ],
+   "titre": "! Soirée Panique !!",
+   "artistes": [],
+   "date": "2027-01-15",
+   "heure": "20:30",
+   "salle": "Toï Toï Le Zinc",
+   "salle_id": "oa-97116157",
+   "ville": "Villeurbanne",
+   "lat": 45.779709,
+   "lon": 4.877152,
+   "url": "https://openagenda.com/villeurbanne2022/events/30852013_soiree-panique-1254111",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Villeurbanne - Agenda culturel",
+    "url": "https://viva.villeurbanne.fr/Agenda/list",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-15"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-21T17:55:47Z",
+   "signale": true
+  },
+  {
    "id": "oa-88627739",
    "ids": [
     "oa-88627739"
@@ -3589,6 +3621,43 @@
    "signale": true
   },
   {
+   "id": "ZkyMmBwZ1A736af",
+   "ids": [
+    "ZkyMmBwZ1A736af"
+   ],
+   "titre": "MOUNTAIN MEN",
+   "artistes": [],
+   "date": "2027-05-14",
+   "heure": "20:45",
+   "salle": "LA PUCE A L'OREILLE",
+   "salle_id": "rZ7SnyZad6S",
+   "ville": "Riom",
+   "lat": 45.886909,
+   "lon": 3.115613,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/mountain-men-billet/idmanif/683007/idseance/4487254",
+   "styles": [
+    "Blues",
+    "Country Blues"
+   ],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-17T13:57:44Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Jazz et blues"
+   ],
+   "premier_scan": "2026-12-21T17:55:47Z",
+   "signale": true
+  },
+  {
    "id": "oa-67317258",
    "ids": [
     "oa-67317258"
@@ -3830,6 +3899,38 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-12-14T19:15:44Z",
+   "signale": true
+  },
+  {
+   "id": "oa-49032346",
+   "ids": [
+    "oa-49032346"
+   ],
+   "titre": "29 mai 2027 - HK en concert à Saint-Etienne (42)",
+   "artistes": [],
+   "date": "2027-05-29",
+   "heure": "19:00",
+   "salle": "La Halle - Cité du Design",
+   "salle_id": "oa-67304486",
+   "ville": "Saint-Étienne",
+   "lat": 45.449412,
+   "lon": 4.385646,
+   "url": "https://openagenda.com/hk-pres-de-chez-vous/events/49032346_29-mai-2027-hk-en-concert-a-saint-etienne-42",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "HK près de chez vous",
+    "url": "https://www.facebook.com/hksaltimbanks/",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-21"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-21T17:55:47Z",
    "signale": true
   },
   {

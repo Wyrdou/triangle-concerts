@@ -1,19 +1,19 @@
 {
- "dernier_scan": "2026-12-21T07:15:43Z",
+ "dernier_scan": "2026-12-21T17:55:47Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 719,
-  "dans_la_zone": 537,
-  "retenus": 169,
-  "sans_style": 88
+  "recus": 727,
+  "dans_la_zone": 543,
+  "retenus": 172,
+  "sans_style": 90
  },
  "styles_vus": [
   [
    "Chanson Francaise",
-   149
+   150
   ],
   [
    "Pop",
@@ -92,6 +92,14 @@
    5
   ],
   [
+   "Blues",
+   4
+  ],
+  [
+   "Country Blues",
+   4
+  ],
+  [
    "Comedy",
    4
   ],
@@ -116,14 +124,6 @@
    3
   ],
   [
-   "Blues",
-   3
-  ],
-  [
-   "Country Blues",
-   3
-  ],
-  [
    "Singer-Songwriter",
    3
   ],
@@ -141,6 +141,10 @@
   ],
   [
    "Loire",
+   3
+  ],
+  [
+   "agrégé",
    3
   ],
   [
@@ -165,10 +169,6 @@
   ],
   [
    "baltrad",
-   2
-  ],
-  [
-   "balfolk",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "255 concert(s) avec la lecture transverse",
+   "message": "259 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 244,
-     "concerts": 230
+     "lus": 248,
+     "concerts": 234
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 355,
+     "lus": 356,
      "concerts": 13
     },
     {
