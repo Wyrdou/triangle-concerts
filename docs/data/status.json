@@ -1,27 +1,27 @@
 {
- "dernier_scan": "2026-12-22T07:15:49Z",
+ "dernier_scan": "2026-12-22T15:54:05Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 727,
-  "dans_la_zone": 543,
+  "recus": 730,
+  "dans_la_zone": 546,
   "retenus": 172,
   "sans_style": 90
  },
  "styles_vus": [
   [
    "Chanson Francaise",
-   150
+   151
   ],
   [
    "Pop",
-   148
+   149
   ],
   [
    "Rock",
-   117
+   118
   ],
   [
    "Hip-Hop/Rap",
@@ -37,7 +37,7 @@
   ],
   [
    "Metal",
-   19
+   20
   ],
   [
    "French Rap",
@@ -45,7 +45,7 @@
   ],
   [
    "World",
-   16
+   17
   ],
   [
    "Jazz",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 357,
+     "lus": 358,
      "concerts": 13
     },
     {
@@ -275,7 +275,7 @@
     },
     {
      "terme": "Tom Misch",
-     "lus": 7,
+     "lus": 6,
      "concerts": 0
     },
     {
