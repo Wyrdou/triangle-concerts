@@ -596,17 +596,6 @@
    "ventes": {},
    "rappels": []
   },
-  "oa-2992115": {
-   "premier_scan": "2026-11-03T15:04:08Z",
-   "ids": [
-    "oa-2992115",
-    "oa-54325496"
-   ],
-   "date": "2026-12-19",
-   "statut": "",
-   "ventes": {},
-   "rappels": []
-  },
   "oa-62828454": {
    "premier_scan": "2026-11-03T15:04:08Z",
    "ids": [
@@ -707,17 +696,6 @@
    "statut": "onsale",
    "ventes": {},
    "rappels": []
-  },
-  "oa-1306880": {
-   "premier_scan": "2026-11-10T07:15:37Z",
-   "ids": [
-    "oa-1306880"
-   ],
-   "date": "2026-12-19",
-   "statut": "rescheduled",
-   "ventes": {},
-   "rappels": [],
-   "signale": true
   },
   "ZkyMmBwZ1A7o9kA": {
    "premier_scan": "2026-11-10T16:26:12Z",
