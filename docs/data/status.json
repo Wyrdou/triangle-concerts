@@ -1,11 +1,11 @@
 {
- "dernier_scan": "2026-12-23T15:48:40Z",
+ "dernier_scan": "2026-12-23T19:15:49Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 730,
+  "recus": 732,
   "dans_la_zone": 546,
   "retenus": 172,
   "sans_style": 90
@@ -116,6 +116,10 @@
    3
   ],
   [
+   "Latin",
+   3
+  ],
+  [
    "Theatre",
    3
   ],
@@ -133,10 +137,6 @@
   ],
   [
    "Classical/Vocal",
-   3
-  ],
-  [
-   "Latin",
    3
   ],
   [
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 357,
+     "lus": 358,
      "concerts": 13
     },
     {
