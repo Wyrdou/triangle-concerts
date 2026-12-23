@@ -1,5 +1,5 @@
 {
- "dernier_scan": "2026-12-23T00:30:18Z",
+ "dernier_scan": "2026-12-23T07:15:49Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "74 concert(s) sur 392 événement(s)"
+   "message": "74 concert(s) sur 407 événement(s)"
   }
  ]
 }
