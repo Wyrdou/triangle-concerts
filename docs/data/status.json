@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-27T15:22:21Z",
+ "dernier_scan": "2026-12-27T19:15:48Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 806,
-  "dans_la_zone": 582,
+  "recus": 804,
+  "dans_la_zone": 581,
   "retenus": 173,
-  "sans_style": 90
+  "sans_style": 89
  },
  "styles_vus": [
   [
@@ -17,11 +17,11 @@
   ],
   [
    "Pop",
-   149
+   148
   ],
   [
    "Rock",
-   119
+   118
   ],
   [
    "Hip-Hop/Rap",
@@ -124,14 +124,6 @@
    4
   ],
   [
-   "Religious",
-   3
-  ],
-  [
-   "Gospel",
-   3
-  ],
-  [
    "Latin",
    3
   ],
@@ -145,6 +137,10 @@
   ],
   [
    "Singer-Songwriter",
+   3
+  ],
+  [
+   "",
    3
   ],
   [
@@ -164,11 +160,15 @@
    3
   ],
   [
-   "Cape Verde",
+   "Religious",
    2
   ],
   [
-   "Electronica Mainstream",
+   "Gospel",
+   2
+  ],
+  [
+   "Cape Verde",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "258 concert(s) avec la lecture transverse",
+   "message": "257 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 248,
-     "concerts": 233
+     "lus": 246,
+     "concerts": 232
     },
     {
      "terme": "récital",

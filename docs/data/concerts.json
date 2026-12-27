@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-3000187",
-   "ids": [
-    "oa-3000187"
-   ],
-   "titre": "Ali Amran en concert à Lyon",
-   "artistes": [],
-   "date": "2026-12-27",
-   "heure": "18:00",
-   "salle": "Bourse du Travail Lyon",
-   "salle_id": "oa-9213199",
-   "ville": "LYON",
-   "lat": 45.759417,
-   "lon": 4.848148,
-   "url": "https://www.fnacspectacles.com/artist/ali-amran/ali-amran-en-concert-a-lyon-4211529/",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Fnac Spectacles",
-    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-11"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "oa-83384191",
    "ids": [
     "oa-83384191"
@@ -62,6 +30,57 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-12-16T18:57:13Z",
+   "signale": true
+  },
+  {
+   "id": "oa-69291188",
+   "ids": [
+    "oa-69291188"
+   ],
+   "titre": "The Sounds of Soul & Gospel Music Tour",
+   "artistes": [],
+   "date": "2026-12-28",
+   "heure": "19:00",
+   "salle": "Cathédrale Saint Jean-Baptiste",
+   "salle_id": "oa-92629915",
+   "ville": "Lyon",
+   "lat": 45.760954,
+   "lon": 4.826479,
+   "url": "https://openagenda.com/the-sounds-of-soul-and-gospel-music-tour/events/69291188_the-sounds-of-soul-and-gospel-music-tour-4397903",
+   "styles": [
+    "gospel",
+    "soul",
+    "Noël",
+    "spirituals",
+    "église",
+    "",
+    "concert de Noël",
+    "chants de Noël",
+    "negro spirituals",
+    "musique sacrée",
+    "quartet",
+    "Div'Addy",
+    "Euromusic",
+    "",
+    "Amazing Grace",
+    "Go Down Moses",
+    "Minuit chrétien",
+    ""
+   ],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "The Sounds of Soul & Gospel Music Tour",
+    "url": "https://www.euromusicproductions.fr/",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-09"
+   },
+   "raisons": [
+    "R&B, soul et funk"
+   ],
+   "premier_scan": "2026-12-27T19:15:48Z",
    "signale": true
   },
   {
