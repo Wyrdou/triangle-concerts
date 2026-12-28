@@ -7,7 +7,7 @@
    ],
    "titre": "Le Concert de Noël - Le Triomphe, Saint-Etienne",
    "artistes": [],
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "heure": "11:00",
    "salle": "Le Triomphe",
    "salle_id": "oa-54936456",
@@ -30,57 +30,6 @@
     "Style non renseigné"
    ],
    "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
-   "id": "oa-69291188",
-   "ids": [
-    "oa-69291188"
-   ],
-   "titre": "The Sounds of Soul & Gospel Music Tour",
-   "artistes": [],
-   "date": "2026-12-28",
-   "heure": "19:00",
-   "salle": "Cathédrale Saint Jean-Baptiste",
-   "salle_id": "oa-92629915",
-   "ville": "Lyon",
-   "lat": 45.760954,
-   "lon": 4.826479,
-   "url": "https://openagenda.com/the-sounds-of-soul-and-gospel-music-tour/events/69291188_the-sounds-of-soul-and-gospel-music-tour-4397903",
-   "styles": [
-    "gospel",
-    "soul",
-    "Noël",
-    "spirituals",
-    "église",
-    "",
-    "concert de Noël",
-    "chants de Noël",
-    "negro spirituals",
-    "musique sacrée",
-    "quartet",
-    "Div'Addy",
-    "Euromusic",
-    "",
-    "Amazing Grace",
-    "Go Down Moses",
-    "Minuit chrétien",
-    ""
-   ],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "The Sounds of Soul & Gospel Music Tour",
-    "url": "https://www.euromusicproductions.fr/",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-09"
-   },
-   "raisons": [
-    "R&B, soul et funk"
-   ],
-   "premier_scan": "2026-12-27T19:15:48Z",
    "signale": true
   },
   {
@@ -3673,7 +3622,7 @@
     {
      "type": "publique",
      "nom": "Vente générale",
-     "debut": "2026-12-17T13:57:44Z"
+     "debut": "2026-12-28T10:06:12Z"
     }
    ],
    "source": {

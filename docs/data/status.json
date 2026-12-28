@@ -1,19 +1,19 @@
 {
- "dernier_scan": "2026-12-28T07:15:47Z",
+ "dernier_scan": "2026-12-28T19:03:09Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 805,
-  "dans_la_zone": 582,
-  "retenus": 173,
+  "recus": 803,
+  "dans_la_zone": 580,
+  "retenus": 172,
   "sans_style": 89
  },
  "styles_vus": [
   [
    "Chanson Francaise",
-   151
+   150
   ],
   [
    "Pop",
@@ -80,15 +80,15 @@
    8
   ],
   [
-   "Children's Music",
-   8
-  ],
-  [
    "R&B",
    7
   ],
   [
    "Club Dance",
+   7
+  ],
+  [
+   "Children's Music",
    7
   ],
   [
@@ -140,10 +140,6 @@
    3
   ],
   [
-   "",
-   3
-  ],
-  [
    "Loire",
    3
   ],
@@ -169,6 +165,10 @@
   ],
   [
    "Cape Verde",
+   2
+  ],
+  [
+   "Electronica Mainstream",
    2
   ]
  ],
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "258 concert(s) avec la lecture transverse",
+   "message": "257 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 247,
-     "concerts": 233
+     "lus": 246,
+     "concerts": 232
     },
     {
      "terme": "récital",
