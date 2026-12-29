@@ -3154,7 +3154,7 @@
     "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
     "licence": "Licence Ouverte 2.0",
     "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
-    "maj": "2026-12-28"
+    "maj": "2026-12-29"
    },
    "raisons": [
     "Rap et hip-hop",
@@ -6107,12 +6107,5 @@
    "signale": false
   }
  ],
- "reperes": [
-  {
-   "artiste": "Orelsan",
-   "salle": "Bercy",
-   "url": "https://www.accorarena.com/fr/",
-   "nouveau": false
-  }
- ]
+ "reperes": []
 }
