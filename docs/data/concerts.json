@@ -7,7 +7,7 @@
    ],
    "titre": "Le Concert de Noël - Le Triomphe, Saint-Etienne",
    "artistes": [],
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "heure": "11:00",
    "salle": "Le Triomphe",
    "salle_id": "oa-54936456",
@@ -4841,6 +4841,144 @@
     "Rap et hip-hop"
    ],
    "premier_scan": "2026-12-03T10:16:41Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73Fbz",
+   "ids": [
+    "ZkyMmBwZ1A73Fbz"
+   ],
+   "titre": "FOREZTIVAL 2027 - PASS 1 JOUR",
+   "artistes": [],
+   "date": "2027-08-06",
+   "heure": "17:00",
+   "salle": "TRELINS -  PLEIN AIR",
+   "salle_id": "rZFSnyZF6e7",
+   "ville": "Trelins",
+   "lat": 45.731744,
+   "lon": 4.007887,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/foreztival-2027-pass-1-jour-billet/idmanif/683265/idseance/4488638",
+   "styles": [],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-29T10:55:50Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-29T16:33:19Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73F_U",
+   "ids": [
+    "ZkyMmBwZ1A73F_U",
+    "ZkyMmBwZ1A73F_V",
+    "ZkyMmBwZ1A73Fj7"
+   ],
+   "titre": "FOREZTIVAL 2027 - PASS 2 JOURS - SAMEDI   DIMANCHE",
+   "artistes": [],
+   "date": "2027-08-06",
+   "heure": "00:00",
+   "salle": "TRELINS -  PLEIN AIR",
+   "salle_id": "rZFSnyZF6e7",
+   "ville": "Trelins",
+   "lat": 45.731744,
+   "lon": 4.007887,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/foreztival-2027-pass-2-jours-billet/idmanif/683271/idseance/4488676",
+   "styles": [],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-29T10:56:04Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-29T16:33:19Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73F_Z",
+   "ids": [
+    "ZkyMmBwZ1A73F_Z"
+   ],
+   "titre": "FOREZTIVAL 2027 - PASS 1 JOUR",
+   "artistes": [],
+   "date": "2027-08-07",
+   "heure": "17:00",
+   "salle": "TRELINS -  PLEIN AIR",
+   "salle_id": "rZFSnyZF6e7",
+   "ville": "Trelins",
+   "lat": 45.731744,
+   "lon": 4.007887,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/foreztival-2027-pass-1-jour-billet/idmanif/683265/idseance/4488640",
+   "styles": [],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-29T10:55:50Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-29T16:33:19Z",
+   "signale": true
+  },
+  {
+   "id": "ZkyMmBwZ1A73Fby",
+   "ids": [
+    "ZkyMmBwZ1A73Fby"
+   ],
+   "titre": "FOREZTIVAL 2027 - PASS 1 JOUR",
+   "artistes": [],
+   "date": "2027-08-08",
+   "heure": "17:00",
+   "salle": "TRELINS -  PLEIN AIR",
+   "salle_id": "rZFSnyZF6e7",
+   "ville": "Trelins",
+   "lat": 45.731744,
+   "lon": 4.007887,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/foreztival-2027-pass-1-jour-billet/idmanif/683265/idseance/4488639",
+   "styles": [],
+   "statut": "onsale",
+   "ventes": [
+    {
+     "type": "publique",
+     "nom": "Vente générale",
+     "debut": "2026-12-29T10:55:50Z"
+    }
+   ],
+   "source": {
+    "type": "ticketmaster",
+    "nom": "Ticketmaster"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-29T16:33:19Z",
    "signale": true
   },
   {

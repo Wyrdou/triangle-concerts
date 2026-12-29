@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-29T07:16:01Z",
+ "dernier_scan": "2026-12-29T16:33:19Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 803,
-  "dans_la_zone": 580,
-  "retenus": 172,
-  "sans_style": 89
+  "recus": 809,
+  "dans_la_zone": 584,
+  "retenus": 176,
+  "sans_style": 93
  },
  "styles_vus": [
   [
@@ -176,8 +176,8 @@
   {
    "nom": "La Coopérative de Mai",
    "url": "https://www.lacoope.org/",
-   "ok": false,
-   "message": "HTTPError"
+   "ok": true,
+   "message": "0 artiste(s) repéré(s)"
   },
   {
    "nom": "Le Fil",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 359,
+     "lus": 358,
      "concerts": 13
     },
     {
