@@ -1,12 +1,12 @@
 {
- "dernier_scan": "2026-12-29T16:33:19Z",
+ "dernier_scan": "2026-12-29T19:15:49Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 809,
-  "dans_la_zone": 584,
+  "recus": 807,
+  "dans_la_zone": 583,
   "retenus": 176,
   "sans_style": 93
  },
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "257 concert(s) avec la lecture transverse",
+   "message": "255 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 246,
-     "concerts": 232
+     "concerts": 230
     },
     {
      "terme": "récital",
