@@ -1,5 +1,5 @@
 {
- "dernier_scan": "2026-12-29T02:58:26Z",
+ "dernier_scan": "2026-12-29T07:16:01Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
@@ -176,8 +176,8 @@
   {
    "nom": "La Coopérative de Mai",
    "url": "https://www.lacoope.org/",
-   "ok": true,
-   "message": "0 artiste(s) repéré(s)"
+   "ok": false,
+   "message": "HTTPError"
   },
   {
    "nom": "Le Fil",
@@ -321,7 +321,7 @@
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
    "ok": true,
-   "message": "74 concert(s) sur 413 événement(s)"
+   "message": "74 concert(s) sur 417 événement(s)"
   }
  ]
 }
