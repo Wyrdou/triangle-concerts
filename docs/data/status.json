@@ -1,11 +1,11 @@
 {
- "dernier_scan": "2026-12-31T16:26:19Z",
+ "dernier_scan": "2026-12-31T19:15:49Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 816,
+  "recus": 815,
   "dans_la_zone": 590,
   "retenus": 182,
   "sans_style": 99
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 363,
+     "lus": 362,
      "concerts": 13
     },
     {
