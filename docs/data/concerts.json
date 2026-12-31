@@ -39,7 +39,7 @@
    ],
    "titre": "Le Concert de Noël - Le Triomphe, Saint-Etienne",
    "artistes": [],
-   "date": "2026-12-31",
+   "date": "2027-01-02",
    "heure": "11:00",
    "salle": "Le Triomphe",
    "salle_id": "oa-54936456",
@@ -574,6 +574,38 @@
    ],
    "premier_scan": "2026-11-05T07:15:36Z",
    "signale": false
+  },
+  {
+   "id": "oa-20256109",
+   "ids": [
+    "oa-20256109"
+   ],
+   "titre": "Concert",
+   "artistes": [],
+   "date": "2027-02-06",
+   "heure": "08:00",
+   "salle": "Salle des fêtes du Prado",
+   "salle_id": "oa-34966727",
+   "ville": "Bessenay",
+   "lat": 45.775695,
+   "lon": 4.55084,
+   "url": "https://openagenda.com/agenda-de-la-commune-de-bessenay/events/20256109_concert-3242366",
+   "styles": [],
+   "statut": "",
+   "ventes": [],
+   "source": {
+    "type": "openagenda",
+    "nom": "Agenda de la Commune de BESSENAY",
+    "url": "https://mairie-bessenay.fr/",
+    "licence": "Licence Ouverte 2.0",
+    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
+    "maj": "2026-12-28"
+   },
+   "raisons": [
+    "Style non renseigné"
+   ],
+   "premier_scan": "2026-12-31T16:26:19Z",
+   "signale": true
   },
   {
    "id": "oa-68450859",
