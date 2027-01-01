@@ -1,14 +1,14 @@
 {
- "dernier_scan": "2026-12-31T19:15:49Z",
+ "dernier_scan": "2027-01-01T01:24:50Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 815,
-  "dans_la_zone": 590,
-  "retenus": 182,
-  "sans_style": 99
+  "recus": 813,
+  "dans_la_zone": 588,
+  "retenus": 181,
+  "sans_style": 98
  },
  "styles_vus": [
   [
@@ -53,7 +53,7 @@
   ],
   [
    "World",
-   17
+   16
   ],
   [
    "Jazz",
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "263 concert(s) avec la lecture transverse",
+   "message": "262 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
-     "lus": 252,
-     "concerts": 238
+     "lus": 251,
+     "concerts": 237
     },
     {
      "terme": "récital",
@@ -240,7 +240,7 @@
     },
     {
      "terme": "festival de musique",
-     "lus": 362,
+     "lus": 359,
      "concerts": 13
     },
     {
@@ -295,7 +295,7 @@
     },
     {
      "terme": "Emma Nissen",
-     "lus": 6,
+     "lus": 5,
      "concerts": 0
     },
     {

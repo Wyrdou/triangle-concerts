@@ -1,38 +1,6 @@
 {
  "concerts": [
   {
-   "id": "oa-79197917",
-   "ids": [
-    "oa-79197917"
-   ],
-   "titre": "Duo en Solo - Concert à 2.... Mais Tout Seul !",
-   "artistes": [],
-   "date": "2026-12-31",
-   "heure": "21:00",
-   "salle": "Château du Rozier",
-   "salle_id": "oa-30031574",
-   "ville": "FEURS",
-   "lat": 45.746044,
-   "lon": 4.226456,
-   "url": "https://www.fnacspectacles.com/artist/duo-en-solo/",
-   "styles": [],
-   "statut": "",
-   "ventes": [],
-   "source": {
-    "type": "openagenda",
-    "nom": "Fnac Spectacles",
-    "url": "https://www.fnacspectacles.com/?srsltid=AY6E962iBRtaOgP-CRJdZOf3RW_8l4GEmcrAachbFbSUnXfviCaonx6n",
-    "licence": "Licence Ouverte 2.0",
-    "licence_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/",
-    "maj": "2026-12-11"
-   },
-   "raisons": [
-    "Style non renseigné"
-   ],
-   "premier_scan": "2026-12-16T18:57:13Z",
-   "signale": true
-  },
-  {
    "id": "oa-83384191",
    "ids": [
     "oa-83384191"
@@ -3316,7 +3284,7 @@
     "url": "https://www.data.gouv.fr/datasets/agenda-ville-de-clermont-ferrand",
     "licence": "Licence Ouverte 2.0",
     "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
-    "maj": "2026-12-31"
+    "maj": "2027-01-01"
    },
    "raisons": [
     "Rap et hip-hop",
