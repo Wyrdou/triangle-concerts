@@ -1,13 +1,13 @@
 {
- "dernier_scan": "2027-01-02T15:21:40Z",
+ "dernier_scan": "2027-01-02T19:15:44Z",
  "ok": true,
  "erreur": "",
  "avertissement": "",
  "telegram": "actif",
  "compteurs": {
-  "recus": 813,
-  "dans_la_zone": 588,
-  "retenus": 181,
+  "recus": 737,
+  "dans_la_zone": 550,
+  "retenus": 180,
   "sans_style": 98
  },
  "styles_vus": [
@@ -26,14 +26,6 @@
   [
    "Hip-Hop/Rap",
    53
-  ],
-  [
-   "Arts et culture",
-   37
-  ],
-  [
-   "Concert",
-   37
   ],
   [
    "Dance/Electronic",
@@ -170,6 +162,14 @@
   [
    "Electronica Mainstream",
    2
+  ],
+  [
+   "rap",
+   2
+  ],
+  [
+   "baltrad",
+   2
   ]
  ],
  "pages": [
@@ -215,13 +215,13 @@
    "nom": "OpenAgenda",
    "type": "openagenda",
    "ok": true,
-   "message": "262 concert(s) avec la lecture transverse",
+   "message": "261 concert(s) avec la lecture transverse",
    "transverse": true,
    "recherches": [
     {
      "terme": "concert",
      "lus": 251,
-     "concerts": 237
+     "concerts": 236
     },
     {
      "terme": "récital",
@@ -320,8 +320,8 @@
   {
    "nom": "Agenda de Clermont-Ferrand",
    "type": "clermont",
-   "ok": true,
-   "message": "75 concert(s) sur 426 événement(s)"
+   "ok": false,
+   "message": "L'agenda de Clermont-Ferrand a répondu 429."
   }
  ]
 }
